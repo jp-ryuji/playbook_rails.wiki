@@ -2,6 +2,7 @@ This check list is supposed to be used on implementation.
 Also it could be copied and pasted as the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
 - General
+  - [ ] Comply with Single Responsibility Principle?
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
   - [ ] No magic numbers?
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
