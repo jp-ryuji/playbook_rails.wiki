@@ -26,7 +26,7 @@ The list should be customized for your team's needs. So you don't need to use al
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2013_11_19/14738)
     - [selleo@medium](https://medium.com/selleo/essential-rubyonrails-patterns-part-1-service-objects-1af9f9573ca1)
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2017_10_16/46482)
-  - [ ] Use `find_each` or `find_in_batches` where necessary?
+  - [ ] Use `find_each`, `find_in_batches` and `pluck` where necessary?
   - [ ] Add `inverse_of` in intermediate tables as follows?
     ```ruby
     class Appointment < ApplicationRecord
