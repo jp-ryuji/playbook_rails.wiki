@@ -105,9 +105,7 @@
   ```
   $ bundle install --path vendor/bundle
 
-  $ git add Gemfile
-
-  $ git add Gemfile.lock
+  $ git add Gemfile Gemfile.lock
 
   $ git commit -m 'Setup initial Gemfile'
   ```
