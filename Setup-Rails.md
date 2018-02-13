@@ -50,3 +50,29 @@
   ```
   $ gem install rails
   ```
+
+***
+
+* Create a Rails app
+  ```
+  $ app_name='<your_app_name>'
+
+  $ database='mysql'
+  # or
+  $ database='postgresql'
+
+  $ rails_version='5.1.4'
+
+  $ rails _${rails_version}_ new ${app_name} --database=${database} --skip-bundle --skip-test
+
+  $ cd ${app_name}
+
+  $ git init
+
+  $ git commit --allow-empty -m "Initial commit"
+
+  $ git add .
+
+  $ git commit -m 'Add default rails'
+  ```
+
