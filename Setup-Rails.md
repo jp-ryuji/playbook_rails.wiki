@@ -1,4 +1,8 @@
-> NOTE: This document is for Mac.
+> NOTE: 
+>
+> - This document is for Mac.
+> 
+> - You can skip this if you have already setup Rails development environment on your local.
 
 * [Install brew](https://brew.sh/index_ja.html)
 
