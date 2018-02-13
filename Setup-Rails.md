@@ -76,3 +76,39 @@
   $ git commit -m 'Add default rails'
   ```
 
+* Set local Ruby version
+  ```
+  $ rbenv local 2.4.3
+
+  $ git add .ruby-version
+
+  $ git commit -m 'Setup .ruby-version'
+  ```
+
+* Add `.gitignore` using gibo
+  ```
+  $ gibo Rails Ruby Emacs vim Linux macOS SASS SublimeText TextMate Vagrant > .gitignore
+  
+  $ git add .gitignore
+
+  $ git commit -m 'Add .gitignore using gibo'
+
+  $ echo '.envrc' >> .gitignore
+
+  $ git add .gitignore
+
+  $ git commit -m 'Add .envrc to .gitignore'
+  ```
+  > .evnrc is for direnv
+
+* Install Gem files
+  ```
+  $ bundle install --path vendor/bundle
+
+  $ git add Gemfile
+
+  $ git add Gemfile.lock
+
+  $ git commit -m 'Setup initial Gemfile'
+  ```
+
