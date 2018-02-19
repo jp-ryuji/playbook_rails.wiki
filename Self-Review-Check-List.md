@@ -2,7 +2,6 @@ This check list is supposed to be used on implementation.
 Also it could be copied and pasted as the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
 - General
-  - [ ] Comply with Single Responsibility Principle?
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
   - [ ] No magic numbers?
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
@@ -10,7 +9,9 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Correct every feedback you got?
   - [ ] Comply with YAGNI?
 - Tests
-  - [ ] Write tests (models / requests / system) where necessary? If not, write the reasons why you didn't or make sure that they are not needed.
+  - [ ] Write tests (models / requests / system) where necessary? Try not to write unnecessary tests. You should focus on the system test more. See below.
+    - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/)
+    ※There're eight articles.
   - [ ] No errors with rspec?
 - Tables
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
@@ -26,7 +27,7 @@ The list should be customized for your team's needs. So you don't need to use al
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2013_11_19/14738)
     - [selleo@medium](https://medium.com/selleo/essential-rubyonrails-patterns-part-1-service-objects-1af9f9573ca1)
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2017_10_16/46482)
-  - [ ] Use `find_each`, `find_in_batches` and `pluck` where necessary?
+  - [ ] Use `find_each` or `find_in_batches` where necessary?
   - [ ] Add `inverse_of` in intermediate tables as follows?
     ```ruby
     class Appointment < ApplicationRecord
