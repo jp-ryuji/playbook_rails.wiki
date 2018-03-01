@@ -1,6 +1,12 @@
 > NOTE: 
 >
 > - This document is for Mac.
+>
+>   If you use windows, use Windows Subsystem for Linux. See below.
+>
+>   (English) https://gorails.com/setup/windows/10
+> 
+>   (Japanese) https://qiita.com/Aruneko/items/c79810b0b015bebf30bb
 > 
 > - You can skip this if you have already setup Rails development environment on your local.
 
