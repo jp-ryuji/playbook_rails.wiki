@@ -9,7 +9,7 @@
     "check_for_bundler": true,
   }
   ```
-- See the usage on [Ruby​Test](https://packagecontrol.io/packages/RubyTest) -> Usage
+- See the usage on https://github.com/maltize/sublime-text-2-ruby-tests#usage
   > Here're some cheat sheet. 
   - Run single ruby test: `Command-Shift-R`
   - Run all ruby tests from current file: `Command-Shift-T`
