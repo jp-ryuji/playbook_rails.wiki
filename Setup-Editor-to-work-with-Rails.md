@@ -12,5 +12,10 @@
     "run_single_rspec_command": "rspec {relative_path}:{line_number}"
   }
   ```
+- See the usage on [Ruby​Test](https://packagecontrol.io/packages/RubyTest) -> Usage
+  > Here're some cheat sheet. 
+  - Run single ruby test: `Command-Shift-R`
+  - Run all ruby tests from current file: `Command-Shift-T`
+  - Run last ruby test(s): `Command-Shift-E`
 
 # rubocop
