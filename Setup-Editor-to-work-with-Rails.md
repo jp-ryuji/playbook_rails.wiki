@@ -7,8 +7,6 @@
   {
     "check_for_rbenv": true,
     "check_for_bundler": true,
-    "run_rspec_command": "rspec {relative_path}",
-    "run_single_rspec_command": "rspec {relative_path}:{line_number}"
   }
   ```
 - See the usage on [Ruby​Test](https://packagecontrol.io/packages/RubyTest) -> Usage
