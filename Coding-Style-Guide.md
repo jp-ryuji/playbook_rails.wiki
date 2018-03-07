@@ -2,4 +2,4 @@
 
 [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
 
-[JavaScript Styleguide](https://github.com/airbnb/javascript)
+[JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
