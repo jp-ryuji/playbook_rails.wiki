@@ -1,3 +1,5 @@
+# Instal Ruby and Rails
+
 > NOTE: 
 >
 > - This document is for Mac.
@@ -63,7 +65,7 @@
 
 ***
 
-* Create a Rails app
+# Create a Rails app
   ```
   $ app_name='<your_app_name>'
 
@@ -86,7 +88,8 @@
 
   $ git commit -m 'Add default rails'
   ```
+***
 
-* Setup initial settings and useful gems
-  * [Closed PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
-  * [Closed PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
+# Setup initial settings and useful gems
+  * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
+  * [PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
