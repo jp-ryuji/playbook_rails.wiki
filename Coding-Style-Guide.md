@@ -1,3 +1,5 @@
+> You should use linter, such as rubocop, to comply with coding style.
+
 [Ruby Styleguide](https://github.com/bbatsov/ruby-style-guide)
 
 [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
