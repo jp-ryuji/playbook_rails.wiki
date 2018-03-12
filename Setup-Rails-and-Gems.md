@@ -96,7 +96,7 @@
 
 The followings are especially important/useful.
 There're notes on some of the PRs ( [example](https://github.com/jp-ryuji/setup_rails/pull/5) )
-Ream them and the REAMDE on each gem.
+Ream them and the REAMDE on each gem ( [example](https://github.com/flyerhzm/bullet) ).
 - rspec and factory_bot
 - capybara
 - bullet
