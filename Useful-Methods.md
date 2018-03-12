@@ -1,0 +1,61 @@
+> Some methods are ones that are enhanced by ActiveSupport. You should check the following site, too. (Actually, you can check the site first.)
+> 
+> http://guides.rubyonrails.org/active_support_core_extensions.html
+
+* & (try!)
+* try
+
+* nil?
+* empty?
+* blank?
+* present?
+* presence
+
+* yield
+* block_given?
+
+* each
+* map
+* each_with_object (Rubocop suggests using each_with_object instead of reduce/inject)
+
+* size (instead of length and count)
+* flatten
+
+* exists?
+* any?
+* all?
+
+* pluck
+
+* find_each
+* find_in_batches
+
+* first
+* last
+
+* include?
+* in?
+
+* values_at
+* fetch_values
+
+* slice
+* except
+* merge
+* select
+* reject
+* dig
+
+* match
+
+* to_param
+* to_query
+
+* starts_with?
+* end_with?
+
+* symbolize_keys (deep_symbolize_keys)
+* stringify_keys (deep_stringify_keys)
+
+* send
+* defind_method
