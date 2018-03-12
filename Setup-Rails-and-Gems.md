@@ -93,3 +93,14 @@
 # Setup initial settings and useful gems
   * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
   * [PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
+
+The followings are especially important/useful.
+There're notes on some of the PRs ( [example](https://github.com/jp-ryuji/setup_rails/pull/5) )
+Ream them and the REAMDE on each gem.
+- rspec and factory_bot
+- capybara
+- bullet
+- rubocop (slim_lint, scss_lint, eslint)
+- brakeman
+- bundler-audit
+- overcommit
