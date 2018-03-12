@@ -95,8 +95,8 @@
   * [PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
 
 The followings are especially important/useful.
-There're notes on some of the PRs ( [example](https://github.com/jp-ryuji/setup_rails/pull/5) )
-Ream them and the REAMDE on each gem ( [example](https://github.com/flyerhzm/bullet) ).
+There're notes on some of the PRs ([example](https://github.com/jp-ryuji/setup_rails/pull/5))
+Ream them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each gem .
 - rspec and factory_bot
 - capybara
 - bullet
