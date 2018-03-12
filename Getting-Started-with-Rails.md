@@ -8,6 +8,7 @@ You can know more in details with the following site. It has not been updated fo
 
 ### References
 * http://guides.rubyonrails.org
+> You should read through the document.
 
 ### Books / Web Sites
 * Ruby
