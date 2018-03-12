@@ -1,4 +1,4 @@
-> Some methods are ones that are enhanced by ActiveSupport. You should check the following site, too. (Actually, you can check the site first.)
+> There're lots of useful methods that are enhanced by ActiveSupport. You should check the following site, too. (Actually, you can check the site first.)
 > 
 > http://guides.rubyonrails.org/active_support_core_extensions.html
 
