@@ -1,4 +1,4 @@
-# Instal Ruby and Rails
+# Install Ruby and Rails
 
 > NOTE: 
 >
