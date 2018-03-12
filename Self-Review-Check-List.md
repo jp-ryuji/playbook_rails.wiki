@@ -10,8 +10,8 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Comply with YAGNI?
 - Tests
   - [ ] Write tests (models / requests / system) where necessary? Try not to write unnecessary tests. You should focus on the system test more. See below.
-    - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/)
-    ※There're eight articles.
+    - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
+    ※There're eight articles. They're Japanese articles, but there're links to English articles.
   - [ ] No errors with rspec?
 - Tables
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
