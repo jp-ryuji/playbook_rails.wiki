@@ -1,4 +1,4 @@
-> You should use linter, such as rubocop, to comply with coding style.
+> You should use linter, such as rubocop and eslint, to comply with coding style.
 
 [Ruby Styleguide](https://github.com/bbatsov/ruby-style-guide)
 
