@@ -104,3 +104,14 @@ Ream them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each
 - brakeman
 - bundler-audit
 - overcommit
+
+* When you think of using gem, check the following.
+  * Think twice when you think of using gem. It's easy, but ...
+    * It increases memory footprint.
+    * You might get stuck with upgrading rails (that get rid of backward compatibility easily) or the gem itself (gem might depend on other gems).
+    * It could be blackbox if you don't understand the gem's behavior enough.
+    * The function depends on the gem, so it might not be easy to change the behavior. (And monkey patching to a gem is not recommended. Then you might get stuck with upgrading the gem.)
+  * Function (to see if it covers your needs. If the gem provides too many functions you don't need, you should implement the function yourself.) 
+  * Documents
+  * Star (to see if it's widely used/supported)
+  * Latest commit (to see if it's well maintained)
