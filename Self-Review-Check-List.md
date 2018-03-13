@@ -27,6 +27,7 @@ The list should be customized for your team's needs. So you don't need to use al
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2013_11_19/14738)
     - [selleo@medium](https://medium.com/selleo/essential-rubyonrails-patterns-part-1-service-objects-1af9f9573ca1)
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2017_10_16/46482)
+    - [Example of Form Object](https://webuild.envato.com/blog/creating-form-objects-with-activemodel-and-virtus/)
   - [ ] Use `find_each` or `find_in_batches` where necessary?
   - [ ] Add `inverse_of` in intermediate tables as follows?
     ```ruby
