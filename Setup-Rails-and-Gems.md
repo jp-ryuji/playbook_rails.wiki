@@ -97,13 +97,18 @@
 The followings are especially important/useful.
 There're notes on some of the PRs ([example](https://github.com/jp-ryuji/setup_rails/pull/5)).
 Read them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each gem .
-- rspec and factory_bot
-- capybara
-- bullet
-- rubocop (also slim_lint, scss_lint, eslint)
-- brakeman
-- bundler-audit
-- overcommit
+- [rspec](https://github.com/rspec/rspec) and [factory_bot](https://github.com/thoughtbot/factory_bot)
+- [capybara](https://github.com/teamcapybara/capybara)
+- [bullet](https://github.com/flyerhzm/bullet)
+- [rubocop](https://github.com/bbatsov/rubocop)
+- [slim_lint](https://github.com/sds/slim-lint)
+- [scss-lint](https://github.com/brigade/scss-lint)
+- [eslint](https://eslint.org/))
+- [brakeman](https://github.com/presidentbeef/brakeman)
+- [bundler-audit](https://github.com/rubysec/bundler-audit)
+- [overcommit](https://github.com/brigade/overcommit)
+- [ridegepole](https://github.com/winebarrel/ridgepole)
+  - If you want to modify existing migration files, don't do that. Thins of using the gem.
 
 * When you think of using gem, check the followings.
   * Think twice when you think of using gem. It's easy, but ...
