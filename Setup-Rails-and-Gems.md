@@ -103,7 +103,7 @@ Read them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each
 - [rubocop](https://github.com/bbatsov/rubocop)
 - [slim_lint](https://github.com/sds/slim-lint)
 - [scss-lint](https://github.com/brigade/scss-lint)
-- [eslint](https://eslint.org/))
+- [eslint](https://eslint.org/)
 - [brakeman](https://github.com/presidentbeef/brakeman)
 - [bundler-audit](https://github.com/rubysec/bundler-audit)
 - [overcommit](https://github.com/brigade/overcommit)
