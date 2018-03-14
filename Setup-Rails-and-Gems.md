@@ -108,7 +108,7 @@ Read them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each
 - [bundler-audit](https://github.com/rubysec/bundler-audit)
 - [overcommit](https://github.com/brigade/overcommit)
 - [ridegepole](https://github.com/winebarrel/ridgepole)
-  - If you want to modify existing migration files, don't do that. Think of using the gem.
+  - Don't modify the existing migration files. If you want to do so, use the gem.
 
 * When you think of using gem, check the followings.
   * Think twice when you think of using gem. It's easy, but ...
