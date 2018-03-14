@@ -96,19 +96,21 @@
 
 The followings are especially important/useful.
 There're notes on some of the PRs ([example](https://github.com/jp-ryuji/setup_rails/pull/5)).
-Ream them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each gem .
+Read them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each gem .
 - rspec and factory_bot
 - capybara
 - bullet
-- rubocop (slim_lint, scss_lint, eslint)
+- rubocop (also slim_lint, scss_lint, eslint)
 - brakeman
 - bundler-audit
 - overcommit
 
-* When you think of using gem, check the following.
+* When you think of using gem, check the followings.
   * Think twice when you think of using gem. It's easy, but ...
     * It increases memory footprint.
-    * You might get stuck with upgrading rails (that get rid of backward compatibility easily) or the gem itself (gem might depend on other gems).
+    * You might get stuck with upgrading ...
+      * Rails (Rails gets rid of backward compatibility easily)
+      * the gem itself (gem depends on other gems oftentimes).
     * It could be blackbox if you don't understand the gem's behavior enough.
     * The function depends on the gem, so it might not be easy to change the behavior. (And monkey patching to a gem is not recommended. Then you might get stuck with upgrading the gem.)
   * Function (to see if it covers your needs. If the gem provides too many functions you don't need, you should implement the function yourself.) 
