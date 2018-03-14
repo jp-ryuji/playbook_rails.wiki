@@ -34,30 +34,31 @@ You can see which gem is popular, well maintained, etc.
 * https://ruby.libhunt.com/
 * https://github.com/hothero/awesome-rails-gem#file-uploading
 
-There’re some options (gems) that are better than the default ones (you might want to check them out on github.
+There’re some options (gems) that are better than the default ones (But they can change as the time passes by).
 * Database
-  * Postgresql (or MySQL) instead of sqlite, obviously.
+  * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
 * Testing framework
-  * rspec (+ capybara) instead of minitest
+  * `rspec` (+ `capybara`) instead of minitest
 * Fixture
-  * factory_bot instead of fixture
+  * `factory_bot` instead of `fixture`
 * View template engine
-  * slim (or haml) instead of erb
+  * `slim` instead of `erb` (`erb` is ok though. `haml` is another option, but `slim` is better.)
 
 Gems that are frequently used
-* rbenv (not gem)
+* `rbenv` (not gem)
 * debugging
-  * pry (binding.pry) or byebug
+  * `pry` (binding.pry) or `byebug`
 * authentication
-  * devise
+  * `devise`
 * pagination
-  * kaminari
+  * `kaminari`
 * database (to avoid N + 1 queries)
-  * bullet (You should know what N + 1 queries is)
+  * `bullet` (You should know what N + 1 queries is)
+    > If you're not sure what N + 1 queries is, refer to https://semaphoreci.com/blog/2017/08/09/faster-rails-eliminating-n-plus-one-queries.html
 * file upload
-  * carrierwave
-  * minimagick (Don’t use rmagick since it’s notorious for memory-leak)
-  * fog-aws (or AWS official)
+  * `carrierwave`
+  * `minimagick` (Don’t use rmagick since it’s notorious for memory-leak)
+  * `fog-aws` (or AWS official)
 
 ### Deployment Environment
 * heroku
