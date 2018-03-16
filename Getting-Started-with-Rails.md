@@ -33,7 +33,7 @@ You can know more in details with the following site. It has not been updated fo
 You can see which gem is popular, well maintained, etc.
 * https://www.ruby-toolbox.com
 * https://ruby.libhunt.com/
-* https://github.com/hothero/awesome-rails-gem#file-uploading
+* https://github.com/hothero/awesome-rails-gem
 
 There’re some options (gems) that are better than the default ones (But they can change as the time passes by).
 * Database
