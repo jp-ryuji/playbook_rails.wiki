@@ -9,7 +9,7 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Correct every feedback you got?
   - [ ] Comply with YAGNI?
 ### Tests
-  - [ ] Write tests (models / requests / system) where necessary? Try not to write unnecessary tests. You should focus on the system test more. See below.
+  - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
     - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
       > There're eight articles. They're Japanese articles, but there're links to the English articles.
   - [ ] No errors with rspec?
