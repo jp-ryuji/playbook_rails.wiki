@@ -1,5 +1,6 @@
 ### Tutorial
 You can learn RoR quickly. The online version is free.
+> ministest and fixtures are used, but rspec and factory_bot is more widely used (and we use them). So you don't need to study minitest and fixtures. But please learn the concept.
 * https://www.railstutorial.org (English version)
 * https://railstutorial.jp/ (Japanese version)
 
@@ -7,8 +8,8 @@ You can know more in details with the following site. It has not been updated fo
 * http://railscasts.com
 
 ### References
-* http://guides.rubyonrails.org
 > You should read through the document.
+* http://guides.rubyonrails.org
 
 ### Books / Web Sites
 * Ruby
