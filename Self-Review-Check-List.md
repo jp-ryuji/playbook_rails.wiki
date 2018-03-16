@@ -17,7 +17,9 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
   - [ ] Add unique indexes where necessary? (Bear in mind that the unique validation provided by rails doesn't work perfectly)
   - [ ] Add composite indexes on columns where needed in intermediate tables?
-        `e.g. add_index :job_categories, [:job_id, :category_id], unique: true`
+    ```ruby
+    e.g. add_index :job_categories, [:job_id, :category_id], unique: true
+    ```
   - [ ] Add constraints, such as `null: false`, `default: <something>`, where necessary?
 ### Models (including Queries)
   - [ ] Add validation where necessary?
