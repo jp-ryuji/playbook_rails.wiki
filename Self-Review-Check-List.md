@@ -15,14 +15,14 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] No errors with rspec?
 ### Tables
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
-  - [ ] Add unique indexes where necessary? (Bear in mind that the unique validation provided by rails doesn't work perfectly)
+  - [ ] Add unique indexes where necessary? (Bear in mind that the unique validation provided by Rails doesn't work perfectly)
   - [ ] Add composite indexes on columns where needed in intermediate tables?
     ```ruby
     e.g. add_index :job_categories, [:job_id, :category_id], unique: true
     ```
   - [ ] Add constraints, such as `null: false`, `default: <something>`, where necessary?
 ### Models (including Queries)
-  - [ ] Add validation where necessary?
+  - [ ] Add validation, such as uniqueness and presence, where necessary? (Database error is shown with the database constraints only) 
   - [ ] No N + 1 queries? (Normally bullet detects them, but it doesn't in some cases. So you should check the log.)
   - [ ] Not fat model? (If it is, think of moving the logic to a class as mentioned at the followings)
     - [codeclimate.com](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/)
@@ -43,3 +43,5 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators or View Objects)
 ### JavaScript
   - [ ] Extract classes appropriately?
+  - [ ] No unnecessary client side validation?
+    > The client side validation is useful for better usability and/or decreasing the traffic to the server. But bear in mind that you have to write extra code. So you shouldn't do that unless it's really required. You should write validation on the database (where the data is stored) and model level (to show appropriate error messages).
