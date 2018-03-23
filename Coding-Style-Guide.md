@@ -1,4 +1,4 @@
-> You should use linter, such as rubocop (for ruby) and eslint/jshint (for JS), to comply with the coding styles.
+> You should use linter, such as rubocop (for ruby) and eslint (for JS), to comply with the coding styles.
 
 [Ruby Styleguide](https://github.com/bbatsov/ruby-style-guide)
 
@@ -6,3 +6,5 @@
 
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
 > Use ES2015 (ES6) for a new project
+
+[JavaScript Styleguide (ES5) by Airbnb](https://github.com/airbnb/javascript/tree/es5-deprecated/es5)
