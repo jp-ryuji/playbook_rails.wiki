@@ -61,6 +61,10 @@ Gems that are frequently used
   * `minimagick` (Don’t use rmagick since it’s notorious for memory-leak)
   * `fog-aws` (or AWS official)
 
+### Reference For SaaS
+* https://12factor.net/ （English）
+* https://12factor.net/ja/ （Japanese）
+
 ### Deployment Environment
 * heroku
   * Using it for a long time is not recommended. But it works for quick deployment.
