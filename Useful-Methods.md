@@ -52,7 +52,7 @@
 * to_param
 * to_query
 
-* starts_with?
+* start_with?
 * end_with?
 
 * symbolize_keys (deep_symbolize_keys)
