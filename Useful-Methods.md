@@ -12,6 +12,7 @@
 * presence
 
 * yield
+* yield_self (Ruby 2.5)
 * block_given?
 
 * each
@@ -59,6 +60,8 @@
 
 * send
 * defind_method
+
+* tap
 
 ---
 
