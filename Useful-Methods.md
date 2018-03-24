@@ -31,8 +31,8 @@
 * find_each
 * find_in_batches
 
-* first
-* last
+* first (this doesn't work when id is uuid)
+* last (the same as above)
 
 * include?
 * in?
