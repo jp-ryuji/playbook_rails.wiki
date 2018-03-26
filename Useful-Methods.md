@@ -59,7 +59,7 @@
 * stringify_keys (deep_stringify_keys)
 
 * send
-* defind_method
+* define_method
 
 * tap
 
