@@ -85,6 +85,7 @@
   $ git init
 
   $ git commit --allow-empty -m "Initial commit"
+  ## This is not mandatory.
 
   $ git add .
 
