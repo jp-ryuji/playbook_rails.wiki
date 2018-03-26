@@ -39,27 +39,33 @@ There’re some options (gems) that are better than the default ones (But they c
 * Database
   * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
 * Testing framework
-  * `rspec` (+ `capybara`) instead of minitest
+  * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of minitest
 * Fixture
-  * `factory_bot` instead of `fixture`
+  * [`factory_bot`](https://github.com/thoughtbot/factory_bot) instead of `fixture`
 * View template engine
-  * `slim` instead of `erb` (`erb` is ok though. `haml` is another option, but `slim` is better.)
+  * [`slim`](https://github.com/slim-template/slim) instead of `erb` (`erb` is ok though. `haml` is another option, but `slim` is better.)
 
 Gems that are frequently used
-* `rbenv` (not gem)
+* [`rbenv`](https://github.com/rbenv/rbenv) (not gem)
 * debugging
   * `pry` (binding.pry) or `byebug`
 * authentication
-  * `devise`
+  * [`devise`](https://github.com/plataformatec/devise) (Some people prefer [`sorcery`](https://github.com/Sorcery/sorcery) because `devise` is hard to customize and complicated. But `sorcery` doesn't support multiple models by default.)
 * pagination
-  * `kaminari`
+  * [`kaminari`](https://github.com/kaminari/kaminari)
 * database (to avoid N + 1 queries)
-  * `bullet` (You should know what N + 1 queries is)
+  * [`bullet`](https://github.com/flyerhzm/bullet) (You should know what N + 1 queries is)
     > If you're not sure what N + 1 queries is, refer to https://semaphoreci.com/blog/2017/08/09/faster-rails-eliminating-n-plus-one-queries.html
 * file upload
-  * `carrierwave`
-  * `minimagick` (Don’t use rmagick since it’s notorious for memory-leak)
-  * `fog-aws` (or AWS official)
+  * [`carrierwave`](https://github.com/carrierwaveuploader/carrierwave)
+  * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak)
+  * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official)
+* configuration
+  * [`config`](https://github.com/railsconfig/config)
+  * [`dotenv-rails`](https://github.com/bkeepers/dotenv)
+* API
+  * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers)
+  * [`jwt`](https://github.com/jwt/ruby-jwt)
 
 ### Reference For SaaS
 * https://12factor.net/ （English）
