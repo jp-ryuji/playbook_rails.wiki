@@ -3,7 +3,7 @@ Also it could be copied and pasted as the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
 ### General
   - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
-  - [ ] Check the code on github yourself before asking for review?
+  - [ ] Did you check the code on github yourself before asking for review?
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
   - [ ] No unnecessary comment?
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when it's really needed.
