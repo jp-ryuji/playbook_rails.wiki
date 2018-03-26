@@ -113,6 +113,9 @@ Read them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each
 - [ridegepole](https://github.com/winebarrel/ridgepole)
   - Don't modify the existing migration files. If you want to do so, use the gem.
 
+***
+
+# Caution when you think of using gem
 * When you think of using gem, check the followings.
   * Think twice when you think of using gem. It's easy, but ...
     * It increases memory footprint.
