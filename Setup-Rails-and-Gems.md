@@ -39,18 +39,18 @@
   >  
   > ref: http://thr3a.hatenablog.com/entry/20160828/1472324261
 
-* Install ruby （The version can be changed. It should be 2.4.3 as of 2018/2/9）
+* Install ruby （The version can be changed. It should be 2.5.0 as of 2018/3/26）
   ```
-  $ MAKE_OPTS="-j 4" rbenv install 2.4.3
+  $ MAKE_OPTS="-j 4" rbenv install 2.5.0
   ```
   > MAKE_OPTS="-j 4" is for parallel compile.
 
 * Set the ruby version
   ```
-  $ rbenv global 2.4.3
+  $ rbenv global 2.5.0
   $ rbenv versions
     system
-  * 2.4.3
+  * 2.5.0
   ```
 
 * Install bundler
