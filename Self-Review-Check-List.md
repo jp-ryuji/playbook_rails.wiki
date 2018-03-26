@@ -12,7 +12,7 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
   - [ ] Features you implemented work properly (on the browser)?
   - [ ] Correct every feedback you got?
-  - [ ] Comply with YAGNI?
+  - [ ] Comply with [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)?
 ### Tests
   - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
     - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
