@@ -72,6 +72,7 @@
   $ database='mysql'
   # or
   $ database='postgresql'
+  ## postgresql is more common with Rails.
 
   $ rails_version='5.1.5'
   ## The version depends on the project.
