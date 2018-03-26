@@ -63,6 +63,12 @@
 
 * tap
 
+* attributes
+```ruby
+user.attributes = { name: 'myname', email: 'myname@example.com' }
+```
+
 ---
 
 * explain
+* to_sql
