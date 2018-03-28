@@ -27,12 +27,12 @@
 
 ### Git
 - git commit log 
-http://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
-http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+  - http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+  - http://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
 
-[Here](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) is a good reference on git commit message.
-[Here](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed) are examples (Rails repository).
+- Examples
+  - [Here](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed) are examples (Rails repository).
 
-In short,
-- Capitalize
-- Imperative form
+- In short,
+  - Capitalize
+  - Imperative form
