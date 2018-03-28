@@ -39,7 +39,7 @@ There’re some options (gems) that are better than the default ones (But they c
 * Database
   * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
 * Testing framework
-  * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of minitest
+  * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of `minitest`
 * Fixture
   * [`factory_bot`](https://github.com/thoughtbot/factory_bot) instead of `fixture`
 * View template engine
