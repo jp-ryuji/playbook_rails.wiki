@@ -64,7 +64,7 @@ Gems that are frequently used
   * [`config`](https://github.com/railsconfig/config)
   * [`dotenv-rails`](https://github.com/bkeepers/dotenv)
 * API
-  * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers)
+  * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers) ([`fast_jsonapi`](https://github.com/Netflix/fast_jsonapi) also can be an option. It's faster.)
   * [`jwt`](https://github.com/jwt/ruby-jwt)
 
 ### Reference For SaaS
