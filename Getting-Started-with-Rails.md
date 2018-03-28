@@ -67,7 +67,7 @@ Gems that are frequently used
   * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers) ([`fast_jsonapi`](https://github.com/Netflix/fast_jsonapi) also can be an option. It's faster.)
   * [`jwt`](https://github.com/jwt/ruby-jwt)
 
-### Reference For SaaS
+### References For SaaS
 * https://12factor.net/ （English）
 * https://12factor.net/ja/ （Japanese）
 
