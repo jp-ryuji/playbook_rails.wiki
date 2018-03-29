@@ -68,6 +68,16 @@
 user.attributes = { name: 'myname', email: 'myname@example.com' }
 ```
 
+* delegate
+
+* html_safe
+
+* squish
+
+* inquiry
+
+* strip_heredoc
+
 ---
 
 * explain
