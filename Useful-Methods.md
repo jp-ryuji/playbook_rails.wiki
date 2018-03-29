@@ -58,7 +58,7 @@
 * symbolize_keys (deep_symbolize_keys)
 * stringify_keys (deep_stringify_keys)
 
-* send
+* send (public_send)
 * define_method
 
 * tap
