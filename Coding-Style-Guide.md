@@ -3,6 +3,7 @@
 [Ruby Styleguide](https://github.com/bbatsov/ruby-style-guide)
 
 [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
+  > Especially, you should care about [time](https://github.com/bbatsov/rails-style-guide#time).
 
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
 > Use ES2015 (ES6) for a new project
