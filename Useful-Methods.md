@@ -67,6 +67,7 @@
 ```ruby
 user.attributes = { name: 'myname', email: 'myname@example.com' }
 ```
+* assign_attributes
 
 * delegate
 
