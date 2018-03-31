@@ -1,4 +1,4 @@
-# Install Ruby and Rails
+### Install Ruby and Rails
 
 > NOTE: 
 >
@@ -65,7 +65,7 @@
 
 ***
 
-# Create a Rails app
+### Create a Rails app
   ```
   $ app_name='<your_app_name>'
 
@@ -93,7 +93,7 @@
   ```
 ***
 
-# Setup initial settings and useful gems
+### Setup initial settings and useful gems
   * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
     > You should refer to them from the oldest (e.g. [Pull Request #1](https://github.com/jp-ryuji/setup_rails/pull/1)).
   * [PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
@@ -116,7 +116,7 @@ Read them and the REAMDE ([example](https://github.com/flyerhzm/bullet)) on each
 
 ***
 
-# Caution when you think of using gem
+### Caution when you think of using gem
 * When you think of using gem, check the followings.
   * Think twice when you think of using gem. It's easy, but ...
     * It increases memory footprint.
