@@ -1,23 +1,27 @@
 This check list is supposed to be used on implementation.
 Also it could be copied and pasted as the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
-### General
-  - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
-  - [ ] Did you check the code on github yourself before asking for review?
+### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
+  - [ ] Did you check the code on github yourself?
+  - [ ] Did you check the code works properly yourself (on the browser if needed)?
+  - [ ] Correct every feedback you got?
   - [ ] No unnecessary comment?
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when it's really needed.
+  - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
+
+### General
+  - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
   - [ ] No magic numbers?
-  - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
-  - [ ] Features you implemented work properly (on the browser)?
-  - [ ] Correct every feedback you got?
   - [ ] Comply with [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)?
+
 ### Tests
   - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
     - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
       > There're eight articles. They're Japanese articles, but there're links to the English articles.
   - [ ] No errors with rspec?
+
 ### Tables
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
   - [ ] Add unique indexes where necessary? (Bear in mind that the unique validation provided by Rails doesn't work perfectly)
@@ -26,6 +30,7 @@ The list should be customized for your team's needs. So you don't need to use al
     e.g. add_index :job_categories, [:job_id, :category_id], unique: true
     ```
   - [ ] Add constraints, such as `null: false`, `default: <something>`, where necessary?
+
 ### Models (including Queries)
   - [ ] Add validation, such as uniqueness and presence, where necessary? (Database error is shown with the database constraints only) 
   - [ ] No N + 1 queries? (Normally bullet detects them, but it doesn't in some cases. So you should check the log.)
@@ -43,9 +48,11 @@ The list should be customized for your team's needs. So you don't need to use al
       belongs_to :patient, inverse_of: :appointments
     end
     ```
+
 ### Controllers / Views / Helpers
   - [ ] Not fat controller?
   - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators or View Objects)
+
 ### JavaScript
   - [ ] Extract classes appropriately?
   - [ ] No unnecessary client side validation?
