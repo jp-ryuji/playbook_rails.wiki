@@ -49,11 +49,16 @@ The list should be customized for your team's needs. So you don't need to use al
     end
     ```
 
-### Controllers / Views / Helpers
-  - [ ] Not fat controller?
+### Controllers
+  - [ ] Not fat controller? (No Login in controller?)
+  - [ ] Split appropriately?
+    - [How DHH Organizes His Rails Controllers](http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/)
+    - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
+
+### Views / Helpers
   - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators or View Objects)
 
 ### JavaScript
   - [ ] Extract classes appropriately?
   - [ ] No unnecessary client side validation?
-    > The client side validation is useful for better usability and/or decreasing the traffic to the server. But bear in mind that you have to write extra code. So you shouldn't do that unless it's really required. You should write validation on the database (where the data is stored) and model level (to show appropriate error messages).
+    > The client side validation by JS is useful for better usability and/or decreasing the traffic to the server. But bear in mind that you have to write extra code. So you shouldn't do that unless it's really required. You should write validation on the database (where the data is stored) and model level (to show appropriate error messages). Most of the time, that is enough.
