@@ -67,6 +67,9 @@ Gems that are frequently used
   * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers) ([`fast_jsonapi`](https://github.com/Netflix/fast_jsonapi) also can be an option. It's faster.)
   * [`jwt`](https://github.com/jwt/ruby-jwt)
 
+### TDD
+* If you're not used to writing tests and unconfident of design (where to put each feature), try TDD. It might help. 
+
 ### References For SaaS
 * https://12factor.net/ （English）
 * https://12factor.net/ja/ （Japanese）
