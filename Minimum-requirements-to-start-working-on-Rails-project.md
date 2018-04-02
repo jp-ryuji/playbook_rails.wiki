@@ -14,6 +14,12 @@
   - class method
   - instance method
   - active_record query
+    - where
+    - includes
+    - joins
+    - group_by
+    - having
+    - AND/OR条件
   - avoid N + 1
 - Controller
   - understanding of fat controller (avoid it)
