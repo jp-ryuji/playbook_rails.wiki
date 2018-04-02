@@ -9,6 +9,7 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] No unnecessary comment?
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when it's really needed.
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
+  - [ ] No test (spec) errors?
 
 ### General
   - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
@@ -20,7 +21,6 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
     - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
       > There're eight articles. They're Japanese articles, but there're links to the English articles.
-  - [ ] No errors with rspec?
 
 ### Tables
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
