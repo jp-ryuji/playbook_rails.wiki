@@ -3,7 +3,7 @@ Also it could be copied and pasted as the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
 ### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
-  - [ ] Did you check the code on github yourself?
+  - [ ] Did you check the code on github yourself before asking for review?
   - [ ] Did you check the code works properly yourself (on the browser if needed)?
   - [ ] Correct every feedback you got?
   - [ ] No unnecessary comment?
