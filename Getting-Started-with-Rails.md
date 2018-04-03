@@ -59,7 +59,7 @@ Gems that are frequently used
 * file upload
   * [`carrierwave`](https://github.com/carrierwaveuploader/carrierwave)
   * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak)
-  * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official)
+  * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official gem, [`aws-sdk-s3`](https://github.com/aws/aws-sdk-ruby))
 * configuration
   * [`config`](https://github.com/railsconfig/config)
   * [`dotenv-rails`](https://github.com/bkeepers/dotenv)
