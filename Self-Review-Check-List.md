@@ -10,6 +10,7 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] No unnecessary comment?
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when it's really needed.
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
+  - [ ] Indent appropriately?
 
 ### General
   - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
