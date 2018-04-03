@@ -51,7 +51,7 @@ The list should be customized for your team's needs. So you don't need to use al
 
 ### Controllers
   - [ ] Not fat controller? (No Login in controller?)
-  - [ ] Split appropriately?
+  - [ ] Organized appropriately?
     - [How DHH Organizes His Rails Controllers](http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/)
     - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
 
