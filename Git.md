@@ -12,3 +12,7 @@
 
 ### Typical commit messages
 - `Make changes according to review`
+- `Add ~ `
+- `Remove ~ `
+- `Fix ~ `
+- `Refactor ~ `
