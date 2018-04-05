@@ -1,0 +1,14 @@
+### Git commit message 
+- References
+  - http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+  - http://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
+
+- In short,
+  - Capitalize
+  - Imperative form
+
+- Examples
+  - [Here](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed) are examples (Rails repository).
+
+### Typical commit messages
+- `Make changes according to review`
