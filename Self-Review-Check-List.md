@@ -24,6 +24,7 @@ The list should be customized for your team's needs. So you don't need to use al
       > There're eight articles. They're Japanese articles, but there're links to the English articles.
 
 ### Tables
+  - [ ] Add indexes to foreign keys?
   - [ ] Add indexes on columns that are used for sql `WHERE` clauses?
   - [ ] Add unique indexes where necessary? (Bear in mind that the unique validation provided by Rails doesn't work perfectly)
   - [ ] Add composite indexes on columns where needed in intermediate tables?
