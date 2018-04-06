@@ -23,6 +23,19 @@
 * flatten
 
 * exists? (See the difference between exists?, present? and any? [here](http://semaphoreci.com/blog/2017/03/14/faster-rails-how-to-check-if-a-record-exists.html))
+```
+> User.exists?(email: 'test@example.com')
+  User Exists (2.5ms)  SELECT  1 AS one FROM "users" WHERE "users"."email" = $1 LIMIT $2  [["email", "test@example.com"], ["LIMIT", 1]]
+=> true
+> User.exists?(email: 'tes@example.com')
+  User Exists (0.4ms)  SELECT  1 AS one FROM "users" WHERE "users"."email" = $1 LIMIT $2  [["email", "tes@example.com"], ["LIMIT", 1]]
+=> false
+
+> User.where(email: 'test@example.com').exists?
+  User Exists (0.5ms)  SELECT  1 AS one FROM "users" WHERE "users"."email" = $1 LIMIT $2  [["email", "test@example.com"], ["LIMIT", 1]]
+=> true
+```
+
 * any?
 * all?
 
