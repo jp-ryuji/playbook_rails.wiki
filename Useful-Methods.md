@@ -96,3 +96,7 @@ user.attributes = { name: 'myname', email: 'myname@example.com' }
 
 * explain
 * to_sql
+
+---
+
+* find_or_create_by
