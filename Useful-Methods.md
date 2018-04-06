@@ -22,7 +22,7 @@
 * size (instead of length and count)
 * flatten
 
-* exists?
+* exists? (See the difference between exists?, present? and any? [here](http://semaphoreci.com/blog/2017/03/14/faster-rails-how-to-check-if-a-record-exists.html))
 * any?
 * all?
 
