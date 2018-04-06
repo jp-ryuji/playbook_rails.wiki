@@ -38,6 +38,16 @@
 
 * any?
 * all?
+```
+> ['foo', 'bar'].all?(&:blank?)
+=> false
+> ['foo', ''].all?(&:blank?)
+=> false
+> ['', ''].all?(&:blank?)
+=> true
+> [nil, ''].all?(&:blank?)
+=> true
+```
 
 * pluck
 
