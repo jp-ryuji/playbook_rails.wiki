@@ -38,6 +38,8 @@ You can see which gem is popular, well maintained, etc.
 There’re some options (gems) that are better than the default ones (But they can change as the time passes by).
 * Database
   * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
+    > `Postgresql` is more widely used and preferred in the Rails world. (See: [Rails survey](http://rails-hosting.com/))
+
 * Testing framework
   * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of `minitest`
 * Fixture
