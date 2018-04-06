@@ -60,6 +60,9 @@ The list should be customized for your team's needs. So you don't need to use al
 ### Views / Helpers
   - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators or View Objects)
 
+### APIs (Rest APIs)
+  - [ ] Do they have versioned namespaces, such as `v1`?
+
 ### JavaScript
   - [ ] Extract classes appropriately?
   - [ ] No unnecessary client side validation?
