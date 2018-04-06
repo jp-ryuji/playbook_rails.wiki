@@ -11,7 +11,8 @@
   - [Here](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed) are examples (Rails repository).
 
 ### Typical commit messages
-- `Make changes according to review` (It's ok sometimes when you make small changes. But try to write a specific message.
+- `Make changes according to review`
+  > It's ok sometimes when you make small changes in one commit. But try to write a specific message.
 - `Replace <old> with <new>`
 - `Rename <old> to <new>`
 - `Add ~ `
