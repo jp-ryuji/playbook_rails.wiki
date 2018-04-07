@@ -6,6 +6,8 @@
   > Especially, you should care about [time](https://github.com/bbatsov/rails-style-guide#time).
 
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
+
+[JavaScript Styleguide (ES2015 (ES6)) by Airbnb (Japanese)](http://mitsuruog.github.io/javascript-style-guide/)
 > Use ES2015 (ES6) for a new project
 
 [JavaScript Styleguide (ES5) by Airbnb](https://github.com/airbnb/javascript/tree/es5-deprecated/es5)
