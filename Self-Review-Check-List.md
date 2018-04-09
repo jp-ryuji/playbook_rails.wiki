@@ -59,7 +59,7 @@ The list should be customized for your team's needs. So you don't need to use al
     - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
 
 ### Views / Helpers
-  - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [Draper](https://github.com/drapergem/draper) or View Objects)
+  - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [Draper](https://github.com/drapergem/draper)) or View Objects)
 
 ### APIs (Rest APIs)
   - [ ] Do they have versioned namespaces, such as `v1`?
