@@ -64,6 +64,6 @@ The list should be customized for your team's needs. So you don't need to use al
   - [ ] Do they have versioned namespaces, such as `v1`?
 
 ### JavaScript
-  - [ ] Extract classes appropriately?
+  - [ ] Extract classes appropriately? (ES 2015 or later)
   - [ ] No unnecessary client side validation?
     > The client side validation by JS is useful for better usability and/or decreasing the traffic to the server. But bear in mind that you have to write extra code. So you shouldn't do that unless it's really required. You should write validation on the database (where the data is stored) and model level (to show appropriate error messages). Most of the time, that is enough.
