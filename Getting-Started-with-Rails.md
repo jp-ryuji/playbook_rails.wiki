@@ -14,6 +14,7 @@ You can know more in details with the following site. It has not been updated fo
 ### Security
 
 * http://guides.rubyonrails.org/security.html
+* https://railsguides.jp/security.html (Japanese)
 
 ### Books / Web Sites
 * Ruby
