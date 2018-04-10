@@ -39,18 +39,18 @@
   >  
   > ref: http://thr3a.hatenablog.com/entry/20160828/1472324261
 
-* Install ruby （The version can be changed. It should be 2.5.0 as of 2018/3/26）
+* Install ruby （The version can be changed. It should be 2.5.1 as of 2018/4/11）
   ```
-  $ MAKE_OPTS="-j 4" rbenv install 2.5.0
+  $ MAKE_OPTS="-j 4" rbenv install 2.5.1
   ```
   > MAKE_OPTS="-j 4" is for parallel compile.
 
 * Set the ruby version
   ```
-  $ rbenv global 2.5.0
+  $ rbenv global 2.5.1
   $ rbenv versions
     system
-  * 2.5.0
+  * 2.5.1
   ```
 
 * Install bundler
@@ -74,7 +74,7 @@
   $ database='postgresql'
   ## postgresql is more common with Rails.
 
-  $ rails_version='5.1.5'
+  $ rails_version='5.2.0'
   ## The version depends on the project.
 
   $ rails _${rails_version}_ new ${app_name} --database=${database} --skip-bundle --skip-test
