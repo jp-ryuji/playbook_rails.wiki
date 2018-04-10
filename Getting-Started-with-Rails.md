@@ -11,6 +11,10 @@ You can know more in details with the following site. It has not been updated fo
 > You should read through the document.
 * http://guides.rubyonrails.org
 
+### Security
+
+* http://guides.rubyonrails.org/security.html
+
 ### Books / Web Sites
 * Ruby
   * [The Ruby Programming Language (English version)](https://www.amazon.co.jp/Ruby-Programming-Language-David-Flanagan/dp/0596516177)
