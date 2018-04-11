@@ -30,7 +30,7 @@ You can know more in details with the following site. It has not been updated fo
   * [7 Patterns to Refactor Fat ActiveRecord Models](http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/)
   * [Refactoring: Ruby Edition: Ruby Edition (English version)](https://www.amazon.co.jp/Refactoring-Ruby-Addison-Wesley-Professional-ebook/dp/B002TIOYWG/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1514173713&sr=1-1-catcorr&keywords=Refactoring%3A+Ruby+Edition%3A+Ruby+Edition)
   * [リファクタリング:Rubyエディション (Japanese version)](https://www.amazon.co.jp/%E3%83%AA%E3%83%95%E3%82%A1%E3%82%AF%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0-Ruby%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3-Jay-Fields/dp/4048678841)
-* Design Patterns
+* Design Patterns (not really recommended)
   * [Design Patterns in Ruby (English version)](https://www.amazon.co.jp/Design-Patterns-Ruby-Addison-Wesley-Professional-ebook/dp/B004YW6M6G/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1514173764&sr=1-1&keywords=Ruby+design+pattern)
   * [Rubyによるデザインパターン (Japanese version)](
   https://www.amazon.co.jp/Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3-Russ-Olsen/dp/4894712857/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1514173729&sr=8-1&keywords=Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3)
