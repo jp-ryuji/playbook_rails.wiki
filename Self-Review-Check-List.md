@@ -36,7 +36,9 @@ The list should be customized for your team's needs. So you don't need to use al
 
 ### Models (including Queries)
   - [ ] Add validation, such as uniqueness and presence, where necessary? (Database error is shown with the database constraints only) 
-  - [ ] No N + 1 queries? (Normally bullet detects them, but it doesn't in some cases. So you should check the log, e.g. `tail -f log/development.log`.)
+  - [ ] No N + 1 queries? 
+    - Normally bullet detects them, but it doesn't in some cases. So you should check the log, e.g. `tail -f log/development.log`.
+    - Sometimes bullet detects wrongly. So make sure if there're actually inefficient queries. If not, think of adding [whitelist](https://github.com/flyerhzm/bullet#whitelist).
   - [ ] Not fat model? (If it is, think of moving the logic to a class as mentioned at the followings)
     - [codeclimate.com](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/)
     - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2013_11_19/14738)
