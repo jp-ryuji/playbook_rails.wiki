@@ -67,6 +67,7 @@ The goal of this is to help developers write well-structured maintainable, easy 
 
 ### APIs (Rest APIs)
   - [ ] Do they have versioned namespaces, such as `v1`?
+  - [ ] Use cache (conditional get and/or middleware such as redis) properly?
 
 ### JavaScript
   - [ ] Extract classes appropriately? (ES 2015 or later)
