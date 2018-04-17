@@ -1,7 +1,7 @@
 This check list is supposed to be used on implementation.
 Also it could be copied and pasted in the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
-The goal of this is to help developers write well-structured maintainable, easy to read and performant code.
+The goal of this is to help developers write **readable, maintainable and performant code**.
 
 ### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
