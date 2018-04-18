@@ -61,6 +61,7 @@ Gems that are frequently used
     > If you're not sure what N + 1 queries is, refer to https://semaphoreci.com/blog/2017/08/09/faster-rails-eliminating-n-plus-one-queries.html
 * file upload
   * [`carrierwave`](https://github.com/carrierwaveuploader/carrierwave)
+    * https://infinum.co/the-capsized-eight/best-rails-image-uploader-paperclip-carrierwave-refile
   * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak)
   * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official gem, [`aws-sdk-s3`](https://github.com/aws/aws-sdk-ruby))
 * configuration
