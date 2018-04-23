@@ -55,6 +55,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
       belongs_to :patient, inverse_of: :appointments
     end
     ```
+  - [ ] No view related logic in models?
 
 ### Controllers
   - [ ] Not fat controller? (No Logic in controller?)
@@ -63,7 +64,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
     - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
 
 ### Views / Helpers
-  - [ ] No complex or view related logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or View Objects)
+  - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or View Objects)
 
 ### APIs (Rest APIs)
   - [ ] Do they have versioned namespaces, such as `v1`?
