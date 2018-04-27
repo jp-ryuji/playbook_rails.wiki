@@ -7,7 +7,7 @@ Those who start working on a Rails project should understand the following stuff
 
 - [Useful Methods](https://github.com/jp-ryuji/playbook/wiki/Useful-Methods)
 
-- [Basic gems setup](https://github.com/jp-ryuji/playbook/wiki/Setup-Rails-and-Gems#set-up-initial-settings-and-useful-gems)
+- [Basic gems setup](https://github.com/jp-ryuji/playbook/wiki/Set-up-Rails-and-Gems#set-up-initial-settings-and-useful-gems)
 
 ---
 
