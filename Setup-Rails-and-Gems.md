@@ -93,7 +93,7 @@
   ```
 ***
 
-### Setup initial settings and useful gems
+### Set up initial settings and useful gems
 > There're notes on some of the PRs ([example](https://github.com/jp-ryuji/setup_rails/pull/5)). Read them carefully.
 
   * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
