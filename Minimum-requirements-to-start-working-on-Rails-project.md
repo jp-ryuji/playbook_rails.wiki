@@ -1,8 +1,20 @@
-### Rails
+Those who start working on a Rails project should understand the following stuff at least.
 
-- [Basic gem setup](https://github.com/jp-ryuji/playbook/wiki/Setup-Rails-and-Gems#setup-initial-settings-and-useful-gems)
+- [Coding Style Guide](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide)
+  > Only those for Ruby and Rails are fine for a Rails project.
+
+- [Self Review Check List](https://github.com/jp-ryuji/playbook/wiki/Self-Review-Check-List)
+
+- [Useful Methods](https://github.com/jp-ryuji/playbook/wiki/Useful-Methods)
+
+- [Basic gems setup](https://github.com/jp-ryuji/playbook/wiki/Setup-Rails-and-Gems#set-up-initial-settings-and-useful-gems)
+
+---
+
+Some of the following stuff are some things that are not covered above (but also important as they're more basic things).
+
 - Database
-  - constraints (not null, index)
+  - constraints (not null, index, unique index)
 - Model
   - understanding of fat model (avoid it)
   - validation (unique, presence, regex, in, etc)
@@ -13,13 +25,12 @@
     - many-to-many (has_many through)
   - class method
   - instance method
-  - active_record query
+  - [Active Record Query](http://guides.rubyonrails.org/active_record_querying.html)
     - where
     - includes
     - joins
     - group_by
     - having
-    - AND/OR条件
   - avoid N + 1
 - Controller
   - understanding of fat controller (avoid it)
