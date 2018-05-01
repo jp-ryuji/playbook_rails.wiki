@@ -2,6 +2,8 @@ Those who start working on a Rails project should understand the following stuff
 
 - [Coding Style Guide](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide)
   > Only those for Ruby and Rails are fine for a Rails project.
+  >
+  > You should integrate rubocop (and necessary linters) to your editor.
 
 - [Self Review Check List](https://github.com/jp-ryuji/playbook/wiki/Self-Review-Check-List)
 
