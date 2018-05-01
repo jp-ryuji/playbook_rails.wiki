@@ -97,19 +97,20 @@
 > There're notes on some of the PRs ([example](https://github.com/jp-ryuji/setup_rails/pull/5)). Read them carefully.
 
   * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
-    - [ ] Setup .ruby-version
-    - [ ] Setup slim
-    - [ ] Setup rspec and factory bot
-    - [ ] Setup capybara
-    - [ ] Setup bullet
+    - [ ] [Setup .ruby-version](https://github.com/jp-ryuji/setup_rails/pull/1)
+    - [ ] [Setup slim](https://github.com/jp-ryuji/setup_rails/pull/4)
+    - [ ] [Setup rspec and factory bot](https://github.com/jp-ryuji/setup_rails/pull/5)
+    - [ ] [Setup capybara](https://github.com/jp-ryuji/setup_rails/pull/6)
+    - [ ] [Setup bullet](https://github.com/jp-ryuji/setup_rails/pull/7)
   * [PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
-    - [ ] Setup rubocop and overcommit
-    - [ ] Setup webpacker
-    - [ ] Setup scss lint
-    - [ ] Setup slim lint
-    - [ ] Setup eslint
-    - [ ] Setup bundler audit 
-    - [ ] Setup brakeman 
+    - [ ] [Setup rubocop and overcommit](https://github.com/jp-ryuji/twitter_clone_ruby/pull/10)
+    - [ ] [Setup webpacker](https://github.com/jp-ryuji/twitter_clone_ruby/pull/14)
+    - [ ] [Setup scss lint](https://github.com/jp-ryuji/twitter_clone_ruby/pull/19)
+    - [ ] [Setup slim lint](https://github.com/jp-ryuji/twitter_clone_ruby/pull/20)
+    - [ ] [Setup eslint](https://github.com/jp-ryuji/twitter_clone_ruby/pull/21)
+    - [ ] [Setup bundler audit](https://github.com/jp-ryuji/twitter_clone_ruby/pull/25)
+    - [ ] [Setup brakeman](https://github.com/jp-ryuji/twitter_clone_ruby/pull/26)
+
 The followings are especially important/useful.
 
 - [rspec](https://github.com/rspec/rspec) and [factory_bot](https://github.com/thoughtbot/factory_bot)
