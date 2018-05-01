@@ -58,6 +58,8 @@ The goal of this is to help developers write **readable, maintainable and perfor
     end
     ```
   - [ ] No view related logic in models?
+  - [ ] Use bulk insert with [activerecord-insert](https://github.com/zdennis/activerecord-import) when there're lots of insert at once?
+    > Because inserting a record one by one brings high load against database.
 
 ### Controllers
   - [ ] Not fat controller? (No Logic in controller?)
