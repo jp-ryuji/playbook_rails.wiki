@@ -11,7 +11,7 @@ Those who start working on a Rails project should understand the following stuff
 
 - [Basic gems setup](https://github.com/jp-ryuji/playbook/wiki/Set-up-Rails-and-Gems#set-up-initial-settings-and-useful-gems)
 
-- Being able to write unit, request and system tests ([See after 'Overall'](https://github.com/jp-ryuji/setup_rails/pull/5)) 
+- Being able to write unit test, request test and system test ([See after 'Overall'](https://github.com/jp-ryuji/setup_rails/pull/5)) 
 
 - Basic understanding of [securing Rails applications](http://guides.rubyonrails.org/security.html)
 
