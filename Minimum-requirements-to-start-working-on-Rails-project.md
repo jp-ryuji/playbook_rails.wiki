@@ -13,7 +13,7 @@ Those who start working on a Rails project should understand the following stuff
 
 - Being able to write unit test, request test and system test ([See after 'Overall'](https://github.com/jp-ryuji/setup_rails/pull/5)) 
 
-- Basic understanding of [securing Rails applications](http://guides.rubyonrails.org/security.html)
+- Understanding of [securing Rails applications](http://guides.rubyonrails.org/security.html)
 
 ---
 
