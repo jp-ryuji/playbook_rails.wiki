@@ -1,3 +1,5 @@
+### Ruby/Rails
+
 > You should use linter, such as rubocop (for ruby) and eslint (for JS), to comply with the coding styles. And integrate them with your editor.
 
 [Ruby Styleguide](https://github.com/bbatsov/ruby-style-guide)
@@ -5,9 +7,14 @@
 [Rails Styleguide](https://github.com/bbatsov/rails-style-guide)
   > Especially, you should care about [time](https://github.com/bbatsov/rails-style-guide#time).
 
+### JavaScript
+
+> Use ES2015 (ES6) for a new project
+
+> See [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint)
+
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
 
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb (Japanese)](http://mitsuruog.github.io/javascript-style-guide/)
-> Use ES2015 (ES6) for a new project
 
 [JavaScript Styleguide (ES5) by Airbnb](https://github.com/airbnb/javascript/tree/es5-deprecated/es5)
