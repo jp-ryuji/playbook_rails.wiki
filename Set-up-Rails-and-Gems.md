@@ -98,6 +98,7 @@
 
   * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
     - [ ] [Setup .ruby-version](https://github.com/jp-ryuji/setup_rails/pull/1)
+    - [ ] [Setup .gitignore](https://github.com/jp-ryuji/setup_rails/pull/2)
     - [ ] [Setup slim](https://github.com/jp-ryuji/setup_rails/pull/4)
     - [ ] [Setup rspec and factory bot](https://github.com/jp-ryuji/setup_rails/pull/5)
     - [ ] [Setup capybara](https://github.com/jp-ryuji/setup_rails/pull/6)
