@@ -13,7 +13,10 @@ Those who start working on a Rails project should understand the following stuff
 
 - Being able to write unit test, request test and system test ([See after 'Overall'](https://github.com/jp-ryuji/setup_rails/pull/5)) 
 
-- Understanding of [securing Rails applications](http://guides.rubyonrails.org/security.html)
+- Understanding of the following things (at least).
+  - [Securing Rails applications](http://guides.rubyonrails.org/security.html)
+  - [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
+  - [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
 
 ---
 
