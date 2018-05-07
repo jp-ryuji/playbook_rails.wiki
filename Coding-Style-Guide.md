@@ -11,7 +11,7 @@
 
 > Use ES2015 (ES6) for a new project
 
-> See [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint) and [ESLint Watch](https://www.npmjs.com/package/eslint-watch)
+> See [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint), [Prettier](https://github.com/prettier/prettier) and [ESLint Watch](https://www.npmjs.com/package/eslint-watch)
 
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
 
