@@ -18,7 +18,7 @@ Those who start working on a Rails project should understand the following stuff
   - [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
   - [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
 
-- Take a look at the code where noted with `NOTE` in [the sample repository](https://github.com/jp-ryuji/twitter_clone_ruby) and the following files under the following directories.
+- Take a look at the code where noted with `NOTE` in [the sample repository](https://github.com/jp-ryuji/twitter_clone_ruby) and the files under the following directories.
   - [csv import/export](https://github.com/jp-ryuji/twitter_clone_ruby/tree/master/app/data_uploaders)
   - [search](https://github.com/jp-ryuji/twitter_clone_ruby/tree/master/app/forms)
   - [value object](https://github.com/jp-ryuji/twitter_clone_ruby/blob/master/app/value_objects/code.rb)
