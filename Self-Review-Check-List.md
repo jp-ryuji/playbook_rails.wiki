@@ -20,6 +20,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
   - [ ] No magic numbers?
   - [ ] Comply with [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)?
+  - [ ] Use [transaction](http://api.rubyonrails.org/classes/ActiveRecord/Transactions/ClassMethods.html) properly? 
 
 ### Tests
   - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
