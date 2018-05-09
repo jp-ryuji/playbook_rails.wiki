@@ -109,4 +109,20 @@ user.attributes = { name: 'myname', email: 'myname@example.com' }
 
 ---
 
-* find_or_create_by
+[The following methods written here.](http://api.rubyonrails.org/classes/ActiveRecord/Relation.html)
+
+* any?
+* blank?
+* build
+* create, create!
+* delete_all
+* destroy_all
+* empty?
+* explain
+* find_or_create_by, find_or_create_by!
+* find_or_initialize_by
+* new
+* reload
+* size
+* to_sql
+* update_all
