@@ -13,7 +13,7 @@
 
 ### Typical commit messages
 - `Make changes according to review`
-  > It's ok sometimes when you make small changes in one commit. But try to write a specific message.
+  > It's ok sometimes when you make small changes in one commit. But try to write a specific message. (This example is not specific although I think it's acceptable.)
 - `Replace <old> with <new>`
 - `Rename <old> to <new>`
 - `Add ~ `
