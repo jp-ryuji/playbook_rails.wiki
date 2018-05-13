@@ -2,6 +2,7 @@
 - References
   - http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
   - http://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message
+    >  This is very informative, but might be a bit too strict? 
 
 - In short,
   - Capitalize
