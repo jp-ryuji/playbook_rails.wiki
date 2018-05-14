@@ -3,6 +3,11 @@ Also it could be copied and pasted in the description on a Pull Request.
 The list should be customized for your team's needs. So you don't need to use all of them.
 The goal of this is to help developers write **readable, maintainable and performant code**.
 
+> Anyone can write code a computer can understand, but professional developers write code *humans* can understand.
+>
+> Clean code is a reader-focused development style that produces software that's easy to write, read and maintain.
+
+
 ### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
   - [ ] Did you check the code on github yourself before asking for review?
