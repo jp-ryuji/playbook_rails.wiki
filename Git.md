@@ -9,7 +9,7 @@
   - Imperative form
 
 - Examples
-  - [Here](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed) are examples (Rails repository).
+  - [Rails repository](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed)
 
 ### Typical commit messages
 - `Make changes according to review`
