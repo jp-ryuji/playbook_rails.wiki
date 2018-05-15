@@ -27,6 +27,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
     > -- Phil Karlton
   - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
+    - [This article](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction) might help you think when you refactor your code. 
   - [ ] No magic numbers?
   - [ ] Comply with [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)?
   - [ ] Use [transaction](http://api.rubyonrails.org/classes/ActiveRecord/Transactions/ClassMethods.html) properly? 
