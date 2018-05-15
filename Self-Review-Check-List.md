@@ -22,6 +22,9 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### General
   - [ ] Use appropriate variable and method names?
+    > There are only two hard things in Computer Science: 
+    > `cache invalidation` and `naming things`.
+    > -- Phil Karlton
   - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
   - [ ] No magic numbers?
