@@ -9,9 +9,11 @@
 
 ### JavaScript
 
-> Use ES2015 (ES6) for a new project
+> Use ES2015 (ES6) for a new project. 
 
 > See [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint), [Prettier](https://github.com/prettier/prettier) and [ESLint Watch](https://www.npmjs.com/package/eslint-watch)
+
+> Think of using a frontend framework such as Vue.js or React.js instead of jQuery.
 
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb](https://github.com/airbnb/javascript)
 
