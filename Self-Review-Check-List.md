@@ -21,7 +21,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Indent appropriately?
 
 ### General
-  - [ ] Use appropriate variable and method names?
+  - [ ] Are variable and method names self-explaining?
     > There are only two hard things in Computer Science: 
     > `cache invalidation` and `naming things`.
     > -- Phil Karlton
