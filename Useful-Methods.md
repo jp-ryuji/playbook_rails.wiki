@@ -16,8 +16,11 @@
 * block_given?
 
 * each
-* map (Get used to the following syntax (e.g.): `%w[a b c].map(&:upcase)`)
-* each_with_object (Rubocop suggests using each_with_object instead of reduce/inject)
+* map
+  > Get used to the following syntax (e.g.): `%w[a b c].map(&:upcase)`
+  >
+  > Use `map` when you want to get an array. Otherwise, use `each`. Differentiate them.
+* each_with_object (Rubocop suggests using each_with_object instead of `reduce` / `inject` )
 
 * size (instead of length and count)
 * flatten
