@@ -51,5 +51,5 @@ Some of the following stuff are some things that are not covered above (but also
 - View
   - decorator (draper)
 - API
-  - Rest API (at least one action)
+  - Restful API
 - rake task
