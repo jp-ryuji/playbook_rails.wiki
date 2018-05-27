@@ -32,7 +32,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Comply with [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)?
   - [ ] Use [transaction](http://api.rubyonrails.org/classes/ActiveRecord/Transactions/ClassMethods.html) properly? 
   - [ ] Make methods private appropriately?
-    > If there're lots of private methods, it's a sign to extract them to a class.
+    > If there're lots of private methods, it's a sign to extract them to a class. (See an [example](https://github.com/jp-ryuji/twitter_clone_ruby/blob/master/app/data_uploaders/users_csv_importer.rb#L23). You can also extract a totally new class instead of creating a class in the existing class.)
 
 ### Tests
   - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
