@@ -15,7 +15,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Does the code meet the requirements?
   - [ ] No test (spec) errors?
   - [ ] Correct every feedback you got?
-    > You should correct not only the line where you're asked for making a change, but also the same/similar mistakes you have made in other lines. 
+    > You should correct not only the line where you're asked for making a change, but also the same/similar mistakes in other lines. 
   - [ ] No unnecessary comment?
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when it's really needed.
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
