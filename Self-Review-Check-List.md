@@ -93,3 +93,10 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Extract classes appropriately? (ES 2015 or later)
   - [ ] No unnecessary client side validation?
     > The client side validation by JS is useful for better usability and/or decreasing the traffic to the server. But bear in mind that you have to write extra code. So you shouldn't do that unless it's really required. You should write validation on the database (where the data is stored) and model level (to show appropriate error messages). Most of the time, that is enough.
+
+---
+
+Some tips to improve the code quality with less effort.
+- Reviewing code each other among junior developers. Then, asking a senior developer for review.
+- Sharing review feedback among developers everyday.
+- Writing down the review feedback on a spreadsheet or something and share them to other developers.
