@@ -9,7 +9,7 @@
 
 ### JavaScript
 
-> Use ES2015 (ES6) for a new project. Then transpile the JS code to ES5 with babel (using webpacker in Rails5). You're supposed to put the code under `app/javascript/packs/`.
+> Use ES2015 (ES6) for a new project. Then transpile the JS code to ES5 with babel (using webpacker in Rails5). You're supposed to put the code under `app/javascript/packs/` ([example](https://github.com/jp-ryuji/twitter_clone_ruby/tree/master/app/javascript/packs)).
 
 > Never use CoffeeScript.
 
