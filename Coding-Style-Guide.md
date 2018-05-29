@@ -9,7 +9,7 @@
 
 ### JavaScript
 
-> Use ES2015 (ES6) for a new project. 
+> Use ES2015 (ES6) for a new project. (Never use CoffeeScript)
 
 > See [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint), [Prettier](https://github.com/prettier/prettier) and [ESLint Watch](https://www.npmjs.com/package/eslint-watch)
 
