@@ -9,7 +9,9 @@
 
 ### JavaScript
 
-> Use ES2015 (ES6) for a new project. (Never use CoffeeScript)
+> Use ES2015 (ES6) for a new project. Then transpile the JS code to ES5 with babel (using webpacker in Rails5). You're supposed to put the code under `app/javascript/packs/`.
+
+> Never use CoffeeScript.
 
 > See [Awesome ESLint](https://github.com/dustinspecker/awesome-eslint), [Prettier](https://github.com/prettier/prettier) and [ESLint Watch](https://www.npmjs.com/package/eslint-watch)
 
