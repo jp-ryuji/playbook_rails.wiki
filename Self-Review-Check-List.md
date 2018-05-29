@@ -90,6 +90,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Use cache (conditional get and/or middleware such as redis) properly?
 
 ### JavaScript
+  > Never use ES5 and CoffeeScript for a new project.
   - [ ] Extract classes appropriately? (ES 2015 or later)
   - [ ] No unnecessary client side validation?
     > The client side validation by JS is useful for better usability and/or decreasing the traffic to the server. But bear in mind that you have to write extra code. So you shouldn't do that unless it's really required. You should write validation on the database (where the data is stored) and model level (to show appropriate error messages). Most of the time, that is enough.
