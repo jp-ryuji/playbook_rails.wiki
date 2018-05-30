@@ -1,3 +1,6 @@
+### Principles
+- You should write tests first to make sure that the refactored code works as expected.
+
 ### Useful gems
 - [scientist](https://github.com/github/scientist) (Developed by github)
 - [suture](https://github.com/testdouble/suture)
