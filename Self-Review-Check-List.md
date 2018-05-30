@@ -11,6 +11,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 ### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
   - [ ] Did you check the code on github yourself before asking for review?
+  - [ ] No [`No newline at end of file`](https://stackoverflow.com/questions/5813311/no-newline-at-end-of-file) warning on github?
   - [ ] Did you check the code works properly yourself (on the browser if needed)?
   - [ ] Does the code meet the requirements?
   - [ ] Are the commits rebased (squashed) for the reviewer to understand the changes easily?
