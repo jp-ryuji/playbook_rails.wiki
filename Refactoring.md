@@ -9,3 +9,4 @@
 ### Some other stuff
 - [Fearlessly Refactoring Legacy Ruby](http://rubykaigi.org/2016/presentations/searls.html)
 - [Refactoring Controller Methods](https://gorails.com/episodes/refactoring-controller-methods)
+- [Refactoring Legacy Rails Controllers](https://blog.codeship.com/refactoring-legacy-rails-controllers/)
