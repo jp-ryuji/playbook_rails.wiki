@@ -1,0 +1,8 @@
+### Useful gems
+- [scientist](https://github.com/github/scientist) (Developed by github)
+- [suture](https://github.com/testdouble/suture)
+- [synvert](https://github.com/xinminlabs/synvert)
+
+### Some other stuff
+- [Fearlessly Refactoring Legacy Ruby](http://rubykaigi.org/2016/presentations/searls.html)
+- [Refactoring Controller Methods](https://gorails.com/episodes/refactoring-controller-methods)
