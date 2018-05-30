@@ -1,5 +1,5 @@
 ### Principles
-- You should write tests first to make sure that the refactored code works as expected.
+- Write tests first to make sure that the code works as expected after refactoring.
 
 ### Useful gems
 - [scientist](https://github.com/github/scientist) (Developed by github)
