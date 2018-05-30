@@ -16,3 +16,4 @@
   4. Refactor your controller integration tests into unit tests.
 - [Fearlessly Refactoring Legacy Ruby](http://rubykaigi.org/2016/presentations/searls.html)
 - [Refactoring Controller Methods](https://gorails.com/episodes/refactoring-controller-methods)（Very basic. Too basic, maybe.)
+- [Refactoring fat model](https://github.com/jp-ryuji/playbook/wiki/Self-Review-Check-List#models-including-queries) (-> `Not fat model?`)
