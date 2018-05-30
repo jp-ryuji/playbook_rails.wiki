@@ -7,6 +7,7 @@
 - [synvert](https://github.com/xinminlabs/synvert)
 
 ### Some other stuff
+- [Railsを責務に応じてリファクタリングするための9つのパターン](http://post.simplie.jp/posts/32)
 - [Fearlessly Refactoring Legacy Ruby](http://rubykaigi.org/2016/presentations/searls.html)
 - [Refactoring Controller Methods](https://gorails.com/episodes/refactoring-controller-methods)
 - [Refactoring Legacy Rails Controllers](https://blog.codeship.com/refactoring-legacy-rails-controllers/)
