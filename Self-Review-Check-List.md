@@ -83,7 +83,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
     - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
 
 ### Views / Helpers
-  - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or View Objects)
+  - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or [View Objects](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/))
 
 ### APIs (Rest APIs)
   - [ ] Do they have versioned namespaces, such as `v1`?
