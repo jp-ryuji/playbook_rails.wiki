@@ -25,3 +25,5 @@ Remove unused styles from CSS
 - [Refactoring Controller Methods](https://gorails.com/episodes/refactoring-controller-methods)（Very basic. Too basic, maybe.)
 - [Refactoring fat model](https://github.com/jp-ryuji/playbook/wiki/Self-Review-Check-List#models-including-queries) (-> `Not fat model?`)
 - [Fat Code Refactoring Techniques](https://github.com/shakacode/fat-code-refactoring-techniques)
+- [Refactoring Ruby: From Subclass to Registry
+](https://blog.codeminer42.com/refactoring-ruby-from-subclass-to-registry-b6fe4db58b18)
