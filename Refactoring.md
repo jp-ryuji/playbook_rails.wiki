@@ -5,6 +5,7 @@
 - [scientist](https://github.com/github/scientist) (Developed by github)
 - [suture](https://github.com/testdouble/suture)
 - [synvert](https://github.com/xinminlabs/synvert)
+- [traceroute](https://github.com/amatsuda/traceroute)
 
 ### References
 - [Railsを責務に応じてリファクタリングするための9つのパターン](http://post.simplie.jp/posts/32)
