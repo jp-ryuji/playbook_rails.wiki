@@ -1,13 +1,19 @@
-### Principles
+## Principles
 - Write tests first to make sure that the code works as expected after refactoring.
 
-### Useful gems
-- [scientist](https://github.com/github/scientist) (Developed by github)
-- [suture](https://github.com/testdouble/suture)
-- [synvert](https://github.com/xinminlabs/synvert)
+## Useful gems
+### Ruby/Rails
+- [scientist](https://github.com/github/scientist) A Ruby library for carefully refactoring critical paths.
+- [suture](https://github.com/testdouble/suture) A Ruby gem that helps you refactor your legacy code
+- [synvert](https://github.com/xinminlabs/synvert) synvert is used to convert ruby code to better syntax.
 - [traceroute](https://github.com/amatsuda/traceroute) A Rake task gem that helps you find the unused routes and controller actions for your Rails 3+ app
+### CSS
+- [purifycss](https://github.com/purifycss/purifycss) 
+Remove unused CSS. Also works with single-page apps.
+- [uncss](https://github.com/uncss/uncss) 
+Remove unused styles from CSS
 
-### References
+## References
 - [Railsを責務に応じてリファクタリングするための9つのパターン](http://post.simplie.jp/posts/32)
 - [Refactoring Legacy Rails Controllers](https://blog.codeship.com/refactoring-legacy-rails-controllers/)
   > The following workflow is written in the `Wrapping Up` part in the article.
