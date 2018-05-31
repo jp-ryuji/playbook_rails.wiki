@@ -5,6 +5,8 @@ Those who start working on a Rails project should understand the following stuff
   >
   > You should integrate rubocop (and necessary linters) to your editor.
 
+- [The Basics of MVC in Rails: Skinny Everything](https://www.sitepoint.com/the-basics-of-mvc-in-rails-skinny-everything/)
+
 - [Self Review Check List](https://github.com/jp-ryuji/playbook/wiki/Self-Review-Check-List)
 
 - [Useful Methods](https://github.com/jp-ryuji/playbook/wiki/Useful-Methods)
