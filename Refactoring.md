@@ -9,7 +9,7 @@
 ### References
 - [Railsを責務に応じてリファクタリングするための9つのパターン](http://post.simplie.jp/posts/32)
 - [Refactoring Legacy Rails Controllers](https://blog.codeship.com/refactoring-legacy-rails-controllers/)
-  > The following workflows are written in the `Wrapping Up` part in the article.
+  > The following workflow is written in the `Wrapping Up` part in the article.
   1. Wrap controller code with pending tests to gain understanding.
   2. Write out the tests. Let test failures guide you to green tests.
   3. When you have full coverage, refactor aggressively down to the models or extract plain Ruby objects.
