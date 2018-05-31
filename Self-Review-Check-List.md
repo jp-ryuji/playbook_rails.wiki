@@ -61,10 +61,10 @@ The goal of this is to help developers write **readable, maintainable and perfor
     - Normally bullet detects them, but it doesn't in some cases. So you should check the log, e.g. `tail -f log/development.log`.
     - Sometimes bullet detects them wrongly. So make sure if there're actually inefficient queries. If not, think of adding [whitelist](https://github.com/flyerhzm/bullet#whitelist).
   - [ ] Not fat model? (If it is, think of moving the logic to a class as mentioned at the followings)
-    - [codeclimate.com](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/)
-    - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2013_11_19/14738)
-    - [selleo@medium](https://medium.com/selleo/essential-rubyonrails-patterns-part-1-service-objects-1af9f9573ca1)
-    - [techracho (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2017_10_16/46482)
+    - [7 Patterns to Refactor Fat ActiveRecord Models](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/)
+    - [肥大化したActiveRecordモデルをリファクタリングする7つの方法 (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2013_11_19/14738)
+    - [Essential RubyOnRails patterns — part 1: Service Objects](https://medium.com/selleo/essential-rubyonrails-patterns-part-1-service-objects-1af9f9573ca1)
+    - [Railsで重要なパターンpart 1: Service Object (Japanese version of the link above)](https://techracho.bpsinc.jp/hachi8833/2017_10_16/46482)
     - [Example of Form Object](https://webuild.envato.com/blog/creating-form-objects-with-activemodel-and-virtus/)
   - [ ] Use `find_each` or `find_in_batches` where necessary?
   - [ ] Add `inverse_of` in intermediate tables as follows?
