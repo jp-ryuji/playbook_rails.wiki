@@ -128,6 +128,7 @@ The followings are especially important/useful.
 - [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
 - [rails_best_practices](https://github.com/flyerhzm/rails_best_practices) a code metric tool for rails projects
 - [sandi_meter](https://github.com/makaroni4/sandi_meter) Static analysis tool for checking Ruby code for Sandi Metz' rules
+- [rubycritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
 
 ***
 
