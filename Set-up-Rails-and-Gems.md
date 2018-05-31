@@ -126,6 +126,7 @@ The followings are especially important/useful.
 - [ridegepole](https://github.com/winebarrel/ridgepole)
   - Don't modify the existing migration files. If you want to do so, use the gem.
 - [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
+- [rails_best_practices](https://github.com/flyerhzm/rails_best_practices) a code metric tool for rails projects
 
 ***
 
