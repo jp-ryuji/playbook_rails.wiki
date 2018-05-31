@@ -125,6 +125,7 @@ The followings are especially important/useful.
 - [overcommit](https://github.com/brigade/overcommit)
 - [ridegepole](https://github.com/winebarrel/ridgepole)
   - Don't modify the existing migration files. If you want to do so, use the gem.
+- [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
 
 ***
 
