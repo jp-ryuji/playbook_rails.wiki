@@ -13,7 +13,7 @@
 
 * yield
 * yield_self (Ruby 2.5)
-* then (Ruby 2.6) alias of `yield_self`
+* then (Ruby 2.6) alias of `yield_self` ([discussion](https://bugs.ruby-lang.org/issues/14594))
 * block_given?
 
 * each
