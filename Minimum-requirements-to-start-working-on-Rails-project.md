@@ -11,7 +11,7 @@ Those who start working on a Rails project should understand the following stuff
 
 - [Useful Methods](https://github.com/jp-ryuji/playbook/wiki/Useful-Methods)
 
-- [Basic gems setup](https://github.com/jp-ryuji/playbook/wiki/Set-up-Rails-and-Gems#set-up-initial-settings-and-useful-gems)
+- [Gems](https://github.com/jp-ryuji/playbook/wiki/Gems)
 
 - Being able to write unit test, request test and system test ([See after 'Overall'](https://github.com/jp-ryuji/setup_rails/pull/5)) 
 
