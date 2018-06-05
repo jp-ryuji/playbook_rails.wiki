@@ -102,8 +102,8 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 #### Some tips to improve the code quality with less effort.
 - Reviewing code each other among junior developers. Then, asking a senior developer for review.
-- Sharing review feedback among developers everyday.
-- Writing down the review feedback on a spreadsheet or something and share them to other developers.
+- Sharing review feedback among developers everyday. (Then you can learn very quickly!!)
+- Writing down review feedback on a spreadsheet or something and share them to other developers. (Then you're respected!!)
 
 #### References
 - [Sandi Metz' Rules For Developers](https://robots.thoughtbot.com/sandi-metz-rules-for-developers)
