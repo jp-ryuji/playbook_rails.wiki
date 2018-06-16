@@ -136,11 +136,6 @@ user.attributes = { name: 'myname', email: 'myname@example.com' }
 
 ---
 
-* explain
-* to_sql
-
----
-
 [The following methods written here.](http://api.rubyonrails.org/classes/ActiveRecord/Relation.html)
 
 * any?
