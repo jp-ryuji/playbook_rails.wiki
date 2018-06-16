@@ -2,7 +2,8 @@
 > 
 > http://guides.rubyonrails.org/active_support_core_extensions.html
 
-* & (try!)
+* &
+> It's same as `try!`
 * try
 
 * nil?
