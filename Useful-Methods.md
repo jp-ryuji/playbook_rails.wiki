@@ -31,29 +31,33 @@
 * flatten
 
 * exists? (See the difference between exists?, present? and any? [here](http://semaphoreci.com/blog/2017/03/14/faster-rails-how-to-check-if-a-record-exists.html))
-```
-> User.exists?(email: 'test@example.com')
+```ruby
+User.exists?(email: 'test@example.com')
   User Exists (2.5ms)  SELECT  1 AS one FROM "users" WHERE "users"."email" = $1 LIMIT $2  [["email", "test@example.com"], ["LIMIT", 1]]
 => true
-> User.exists?(email: 'tes@example.com')
+
+User.exists?(email: 'tes@example.com')
   User Exists (0.4ms)  SELECT  1 AS one FROM "users" WHERE "users"."email" = $1 LIMIT $2  [["email", "tes@example.com"], ["LIMIT", 1]]
 => false
 
-> User.where(email: 'test@example.com').exists?
+User.where(email: 'test@example.com').exists?
   User Exists (0.5ms)  SELECT  1 AS one FROM "users" WHERE "users"."email" = $1 LIMIT $2  [["email", "test@example.com"], ["LIMIT", 1]]
 => true
 ```
 
 * any?
 * all?
-```
-> ['foo', 'bar'].all?(&:blank?)
+```ruby
+['foo', 'bar'].all?(&:blank?)
 => false
-> ['foo', ''].all?(&:blank?)
+
+['foo', ''].all?(&:blank?)
 => false
-> ['', ''].all?(&:blank?)
+
+['', ''].all?(&:blank?)
 => true
-> [nil, ''].all?(&:blank?)
+
+[nil, ''].all?(&:blank?)
 => true
 ```
 
@@ -66,7 +70,27 @@
 * last (the same as above)
 
 * include?
+```ruby
+[1, 2, 3].include?(3)
+=> true
+
+(0...10).include?(3)
+=> true
+
+(0...10).include?(10)
+=> false
+```
 * in?
+```ruby
+(3).in?([1,2,3])
+=> true
+
+(3).in?(0...10)
+=> true
+
+(10).in?(0...10)
+=> false
+```
 
 * values_at
 * fetch_values
@@ -128,6 +152,20 @@ user.attributes = { name: 'myname', email: 'myname@example.com' }
 * empty?
 * explain
 * find_or_create_by, find_or_create_by!
+```ruby
+Job.find(1000)
+=> ActiveRecord::RecordNotFound: Couldn't find Job with 'id'=1000
+
+job = Job.find_or_create_by(id: 1000) do |j|
+  j.id_token = 'new_id_token'
+end
+
+job.new_record?
+=> true
+
+job.id_token
+=> "new_id_token"
+```
 * find_or_initialize_by
 * new
 * reload
