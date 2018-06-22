@@ -10,6 +10,8 @@
 ### Rspec
 
 [RSpec Style Guide](https://github.com/reachlocal/rspec-style-guide)
+- The following rules can be ignored.
+  - [The One Expectation](https://github.com/reachlocal/rspec-style-guide#the-one-expectation)
 
 ### JavaScript
 
