@@ -30,48 +30,6 @@ You can know more in details with the following site. It has not been updated fo
   * [Rubyによるデザインパターン (Japanese version)](
   https://www.amazon.co.jp/Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3-Russ-Olsen/dp/4894712857/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1514173729&sr=8-1&keywords=Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3)
 
-### Gems
-You can see which gem is popular, well maintained, etc.
-* https://www.ruby-toolbox.com
-* https://ruby.libhunt.com/
-* https://github.com/hothero/awesome-rails-gem
-
-There’re some options (gems) that are better than the default ones (But they can change as the time passes by).
-* Database
-  * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
-    > `Postgresql` is more widely used and preferred in the Rails world. (See: [Rails survey](http://rails-hosting.com/))
-
-* Testing framework
-  * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of `minitest`
-* Fixture
-  * [`factory_bot`](https://github.com/thoughtbot/factory_bot) instead of `fixture`
-* View template engine
-  * [`slim`](https://github.com/slim-template/slim) instead of `erb` (`erb` is ok though. `haml` is another option, but `slim` is better.)
-
-Gems that are frequently used
-* [`rbenv`](https://github.com/rbenv/rbenv) (not gem)
-* debugging
-  * `pry` (binding.pry) or `byebug`
-* authentication
-  * [`devise`](https://github.com/plataformatec/devise) (Some people prefer [`sorcery`](https://github.com/Sorcery/sorcery) because `devise` is hard to customize and complicated. But `sorcery` doesn't support multiple models by default.)
-* pagination
-  * [`kaminari`](https://github.com/kaminari/kaminari)
-* database (to avoid N + 1 queries)
-  * [`bullet`](https://github.com/flyerhzm/bullet) (You should know what N + 1 queries is)
-    > If you're not sure what N + 1 queries is, refer to https://semaphoreci.com/blog/2017/08/09/faster-rails-eliminating-n-plus-one-queries.html
-* file upload
-  * [`carrierwave`](https://github.com/carrierwaveuploader/carrierwave)
-    * https://infinum.co/the-capsized-eight/best-rails-image-uploader-paperclip-carrierwave-refile
-  * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak)
-  * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official gem, [`aws-sdk-s3`](https://github.com/aws/aws-sdk-ruby))
-    > Don't use aws-sdk if not needed. You can use aws-sdk-s3 though.
-* configuration
-  * [`config`](https://github.com/railsconfig/config)
-  * [`dotenv-rails`](https://github.com/bkeepers/dotenv)
-* API
-  * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers) ([`fast_jsonapi`](https://github.com/Netflix/fast_jsonapi) also can be an option. It's faster.)
-  * [`jwt`](https://github.com/jwt/ruby-jwt)
-
 ### TDD
 * If you're not used to writing tests and unconfident of design (where to put each feature), try TDD. It might help. 
 
