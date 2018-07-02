@@ -14,7 +14,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] No [`No newline at end of file`](https://stackoverflow.com/questions/5813311/no-newline-at-end-of-file) warning on github?
   - [ ] Did you check the code works properly yourself (on the browser if needed)?
   - [ ] Does the code meet the requirements?
-  - [ ] Are the commits rebased (squashed) for the reviewer to understand the changes easily?
+  - [ ] Are the commits rebased (squashed) for the reviewers to understand the changes easily?
   - [ ] No test (spec) errors?
   - [ ] Correct every feedback you got?
     > You should correct not only the line where you've got feedback, but also the same/similar code in other lines. 
