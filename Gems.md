@@ -36,6 +36,49 @@ The followings are especially important/useful.
 - [rubycritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
   > It wraps around three static analysis gems - Reek (ruby code smells), Flay (code duplication detection) and Flog (ABC metrics).
 
+### Tips on gems
+
+You can see which gem is popular, well maintained, etc.
+* https://www.ruby-toolbox.com
+* https://ruby.libhunt.com/
+* https://github.com/hothero/awesome-rails-gem
+
+There’re some options (gems) that are better than the default ones (But they can change as the time passes by).
+* Database
+  * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
+    > `Postgresql` is more widely used and preferred in the Rails world. (See: [Rails survey](http://rails-hosting.com/))
+
+* Testing framework
+  * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of `minitest`
+* Fixture
+  * [`factory_bot`](https://github.com/thoughtbot/factory_bot) instead of `fixture`
+* View template engine
+  * [`slim`](https://github.com/slim-template/slim) instead of `erb` (`erb` is ok though. `haml` is another option, but `slim` is better.)
+
+Gems that are frequently used
+* [`rbenv`](https://github.com/rbenv/rbenv) (not gem)
+* debugging
+  * `pry` (binding.pry) or `byebug`
+* authentication
+  * [`devise`](https://github.com/plataformatec/devise) (Some people prefer [`sorcery`](https://github.com/Sorcery/sorcery) because `devise` is hard to customize and complicated. But `sorcery` doesn't support multiple models by default.)
+* pagination
+  * [`kaminari`](https://github.com/kaminari/kaminari)
+* database (to avoid N + 1 queries)
+  * [`bullet`](https://github.com/flyerhzm/bullet) (You should know what N + 1 queries is)
+    > If you're not sure what N + 1 queries is, refer to https://semaphoreci.com/blog/2017/08/09/faster-rails-eliminating-n-plus-one-queries.html
+* file upload
+  * [`carrierwave`](https://github.com/carrierwaveuploader/carrierwave)
+    * https://infinum.co/the-capsized-eight/best-rails-image-uploader-paperclip-carrierwave-refile
+  * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak)
+  * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official gem, [`aws-sdk-s3`](https://github.com/aws/aws-sdk-ruby))
+    > Don't use aws-sdk if not needed. You can use aws-sdk-s3 though.
+* configuration
+  * [`config`](https://github.com/railsconfig/config)
+  * [`dotenv-rails`](https://github.com/bkeepers/dotenv)
+* API
+  * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers) ([`fast_jsonapi`](https://github.com/Netflix/fast_jsonapi) also can be an option. It's faster.)
+  * [`jwt`](https://github.com/jwt/ruby-jwt)
+
 ***
 
 ### Caution when you think of using gem
