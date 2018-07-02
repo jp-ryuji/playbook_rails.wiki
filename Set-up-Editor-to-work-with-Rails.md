@@ -1,5 +1,5 @@
-# rspec 
-## Sublime Text 3 (with rbenv and rspec3)
+## rspec 
+### Sublime Text 3 (with rbenv and rspec3)
 - Install [Ruby​Test](https://packagecontrol.io/packages/RubyTest)
   > It says `Sublime Text 2 plugin for running ruby tests!`, but it works with `ST3`, too.
 - Add the following setting from `[Preferences] -> [Package Settings] -> [RubyTest] -> [Settings - User]` on ST3.
@@ -15,4 +15,4 @@
   - Run all ruby tests from current file: `Command-Shift-T`
   - Run last ruby test(s): `Command-Shift-E`
 
-# rubocop
+## rubocop
