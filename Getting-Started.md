@@ -31,7 +31,7 @@ You can know more in details with the following site. It has not been updated fo
   https://www.amazon.co.jp/Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3-Russ-Olsen/dp/4894712857/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1514173729&sr=8-1&keywords=Ruby%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3)
 
 ### TDD
-> If you're not used to writing tests and unconfident of design (where to put each feature), try TDD. It might help. 
+> If you're not used to writing tests or unconfident of design (where to put each feature), try TDD. It might help. 
 * [Test-driven development on Wikipedia](https://en.wikipedia.org/wiki/Test-driven_development) -> `Test-driven development cycle`
 
 
