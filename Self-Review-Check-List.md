@@ -22,7 +22,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when really needed.
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
   - [ ] Indent appropriately?
-    > You should use [liners](https://github.com/jp-ryuji/playbook/wiki/Set-up-Rails-and-Gems#set-up-initial-settings-and-useful-gems).
+    > You should use liners, such as rubocop for ruby and eslint for js.
 
 ### General
   - [ ] Are variable and method names self-explaining?
