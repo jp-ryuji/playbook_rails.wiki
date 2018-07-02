@@ -1,5 +1,5 @@
 ## Principles
-- Write tests first to make sure that the code works as expected after refactoring.
+- Write tests first to make sure that the code works as expected.
 
 ## Useful gems
 ### Ruby/Rails
