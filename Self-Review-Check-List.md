@@ -10,7 +10,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
-  - [ ] Follow [the coding style guides](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide) including the indents?
+  - [ ] Follow [the coding style guides](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide)?
     > You should use linters, such as rubocop for Ruby and ESLint for JS.
   - [ ] Did you check the code on github yourself before asking for review?
   - [ ] No [`No newline at end of file`](https://stackoverflow.com/questions/5813311/no-newline-at-end-of-file) warning on github?
