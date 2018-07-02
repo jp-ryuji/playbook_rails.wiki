@@ -47,6 +47,22 @@ There’re some options (gems) that are better than the default ones (But they c
 * Database
   * `Postgresql` (or `MySQL`) instead of `sqlite`, obviously.
     > `Postgresql` is more widely used and preferred in the Rails world. (See: [Rails survey](http://rails-hosting.com/))
+  * In case of MySQL, the `database.yml` and `schema.rb` should be as follows.
+    ```yaml
+    # database.yml
+
+    adapter: mysql2
+    encoding: utf8mb4
+    charset: utf8mb4
+    collation: utf8mb4_general_ci
+    ```
+    ```ruby
+    # schema.rb
+
+    create_table "applicants", force: :cascade, options: "ENGINE=InnoDB DEFAULT CHARSET=utf8mb4" do |t|
+      ...
+    end
+    ```
 
 * Testing framework
   * [`rspec`](https://github.com/rspec/rspec) (+ [`capybara`](https://github.com/teamcapybara/capybara)) instead of `minitest`
