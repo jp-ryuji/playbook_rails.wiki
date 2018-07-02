@@ -10,6 +10,8 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### Manners
   - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
+  - [ ] Follow [the coding style guides](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide) including the indents?
+    > You should use liners, such as rubocop for Ruby and ESLint for JS.
   - [ ] Did you check the code on github yourself before asking for review?
   - [ ] No [`No newline at end of file`](https://stackoverflow.com/questions/5813311/no-newline-at-end-of-file) warning on github?
   - [ ] Did you check the code works properly yourself (on the browser if needed)?
@@ -21,8 +23,6 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] No unnecessary comment?
     > The basic rule is that never write comment at all (= Code should be clear enough without comment). But you can write comment when really needed.
   - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
-  - [ ] Follow [the coding style guides](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide) including the indents?
-    > You should use liners, such as rubocop for Ruby and ESLint for JS.
 
 ### General
   - [ ] Are variable and method names self-explaining?
