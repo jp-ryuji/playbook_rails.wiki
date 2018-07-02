@@ -1,9 +1,7 @@
 Those who start working on a Rails project should understand the following stuff at least.
 
 - [Coding Style Guide](https://github.com/jp-ryuji/playbook/wiki/Coding-Style-Guide)
-  > Only those for Ruby and Rails are fine for a Rails project.
-  >
-  > You should integrate rubocop (and necessary linters) to your editor.
+  > You should integrate rubocop and eslint to your editor.
 
 - [The Basics of MVC in Rails: Skinny Everything](https://www.sitepoint.com/the-basics-of-mvc-in-rails-skinny-everything/)
 
