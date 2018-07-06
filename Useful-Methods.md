@@ -135,6 +135,12 @@ user.attributes = { name: 'myname', email: 'myname@example.com' }
 
 * strip_heredoc
 
+* `*`
+```ruby
+[*1..5]
+=> [1, 2, 3, 4, 5]
+```
+
 ---
 
 [The following methods written here.](http://api.rubyonrails.org/classes/ActiveRecord/Relation.html)
