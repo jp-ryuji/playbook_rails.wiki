@@ -140,6 +140,15 @@ user.attributes = { name: 'myname', email: 'myname@example.com' }
 [*1..5]
 => [1, 2, 3, 4, 5]
 ```
+```ruby
+a, *b = [1, 2 ,3]
+=> [1, 2, 3]
+
+b
+=> [2, 3]
+```
+
+* rjust
 
 ---
 
