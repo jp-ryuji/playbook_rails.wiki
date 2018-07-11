@@ -11,6 +11,10 @@
 - Examples
   - [Rails repository](https://github.com/rails/rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed)
 
+### Manners
+- 1 PR should do 1 thing.
+- 1 might include some changes, but all of them should be for 1 thing.
+
 ### Typical commit messages
 - `Make changes according to review`
   > It's ok sometimes when you make small changes in one commit. But try to write a specific message. (This example is not specific although I think it's acceptable.)
