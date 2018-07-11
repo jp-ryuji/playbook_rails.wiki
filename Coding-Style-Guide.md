@@ -13,7 +13,8 @@
 - The following rules can be ignored.
   - [The One Expectation](https://github.com/reachlocal/rspec-style-guide#the-one-expectation)
 
-[Better Specs](http://www.betterspecs.org/)
+[Better Specs](http://www.betterspecs.org/) ([Ja](http://www.betterspecs.org/jp/))
+
 
 ### JavaScript
 
