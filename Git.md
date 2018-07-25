@@ -14,6 +14,7 @@
 ### Manners
 - 1 PR should do 1 thing.
 - 1 might include some changes, but all of them should be for 1 thing.
+- Commits should be separated to meaning flock for a reviewer to check the PR (each commit) easily.
 
 ### Typical commit messages
 - `Make changes according to review`
