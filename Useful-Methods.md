@@ -28,7 +28,8 @@
 * keys
 * values
 
-* size (instead of length and count)
+* size ([instead of length and count](https://stackoverflow.com/questions/12253277/size-length-and-count-in-rails))
+
 * flatten
 
 * exists? (See the difference between exists?, present? and any? [here](http://semaphoreci.com/blog/2017/03/14/faster-rails-how-to-check-if-a-record-exists.html))
