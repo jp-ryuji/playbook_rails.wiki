@@ -78,7 +78,8 @@
   ## The version depends on the project.
 
   $ rails _${rails_version}_ new ${app_name} --database=${database} --skip-bundle --skip-test
-  ## --skip-test is for not installing minitest because we use rspec  
+  ## --skip-test is for not installing minitest because we use rspec.  
+  ## --skip-action-cable and --skip-turbolinks are likely options.
 
   $ cd ${app_name}
 
