@@ -74,7 +74,7 @@
   $ database='postgresql'
   ## postgresql is more common with Rails.
 
-  $ rails_version='5.2.0'
+  $ rails_version='5.2.1'
   ## The version depends on the project.
 
   $ rails _${rails_version}_ new ${app_name} --database=${database} --skip-bundle --skip-test
