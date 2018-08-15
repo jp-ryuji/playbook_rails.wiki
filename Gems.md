@@ -28,6 +28,7 @@ The followings are especially important/useful.
 - [brakeman](https://github.com/presidentbeef/brakeman)
 - [bundler-audit](https://github.com/rubysec/bundler-audit)
 - [overcommit](https://github.com/brigade/overcommit)
+- [seed-fu](https://github.com/mbleigh/seed-fu) Advanced seed data handling for Rails, combining the best practices of several methods together.
 - [ridegepole](https://github.com/winebarrel/ridgepole)
   - Don't modify the existing migration files. If you want to do so, use the gem.
 - [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
