@@ -92,3 +92,7 @@
 
   $ git commit -m 'Add default rails'
   ```
+
+---
+
+* You might think of using UUID for ID.
