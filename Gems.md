@@ -40,6 +40,7 @@ The followings are especially important/useful.
 ### Tips on gems
 
 You can see which gem is popular, well maintained, etc.
+* https://github.com/markets/awesome-ruby
 * https://www.ruby-toolbox.com
 * https://ruby.libhunt.com/
 * https://github.com/hothero/awesome-rails-gem
