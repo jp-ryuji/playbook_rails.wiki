@@ -9,7 +9,8 @@
 
 ### Rspec
 
-[RSpec Style Guide](https://github.com/reachlocal/rspec-style-guide)
+[RSpec Style Guide](https://github.com/rubocop-hq/rspec-style-guide)
+> This RSpec style guide outlines the recommended best practices for real-world programmers to write code that can be maintained by other real-world programmers.
 - The following rules can be ignored.
   - [The One Expectation](https://github.com/reachlocal/rspec-style-guide#the-one-expectation)
 
