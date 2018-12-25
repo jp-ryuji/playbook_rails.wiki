@@ -6,3 +6,7 @@
 
 - Reference Implementation
   - [Operation class at Trailblazer](https://github.com/trailblazer/trailblazer/tree/master/lib/trailblazer/operation)
+
+- Recommended Books
+  - [Domain-Driven Design by Eric Evans](https://www.amazon.co.jp/dp/B00794TAUG)
+  - [エリック・エヴァンスのドメイン駆動設計](https://www.amazon.co.jp/dp/B00GRKD6XU)
