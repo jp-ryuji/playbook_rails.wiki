@@ -3,3 +3,6 @@
   - [SKYLIGHT](https://www.skylight.io/)
 
 - [Ruby Rogues](https://devchat.tv/ruby-rogues/)
+
+- Reference Implementation
+  - [Operation class at Trailblazer](https://github.com/trailblazer/trailblazer/tree/master/lib/trailblazer/operation)
