@@ -40,7 +40,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 ### Tests
   - [ ] Write tests (models / requests / system) where necessary? Write tests, but try not to write unnecessary tests. See below.
-    - [TDD再考](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
+    - [TDD再考 (Reconsider TDD)](https://ubiteku.oinker.me/2015/07/21/tdd-is-dead-long-live-testing/) 
       > There're eight articles. They're Japanese articles, but there're links to the English articles.
     - Private methods
       - You don't need to write unit tests for private methods. But if there're many private methods, that might be against SRP. Then you should think of creating a new class.
