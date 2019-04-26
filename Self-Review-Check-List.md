@@ -91,6 +91,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 ### APIs (Rest APIs)
   - [ ] Do they have versioned namespaces, such as `v1`?
   - [ ] Use cache (conditional get and/or middleware such as redis) properly?
+  - [ ] Did you write documents of APIs?
 
 ### JavaScript
   > Never use ES5 and CoffeeScript for a new project.
