@@ -56,7 +56,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Add constraints, such as `null: false`, `default: <something>`, where necessary?
 
 ### Models (including Queries)
-  - [ ] Add validation, such as `uniqueness` and `presence`, where necessary? (Database error is shown with the database constraints only) 
+  - [ ] Add validation, such as `uniqueness` and `presence`, where necessary? (Database error, which shouldn't be shown to users, is shown if there's database constraint only without validation by Rails) 
   - [ ] No [N + 1 queries](https://semaphoreci.com/blog/2017/08/09/faster-rails-eliminating-n-plus-one-queries.html)? 
     - Normally bullet detects them, but it doesn't in some cases. So you should check the log, e.g. `tail -f log/development.log`.
     - Sometimes bullet detects them wrongly. So make sure if there're actually inefficient queries. If not, think of adding [whitelist](https://github.com/flyerhzm/bullet#whitelist).
