@@ -10,3 +10,5 @@
 - Recommended Books
   - [Domain-Driven Design by Eric Evans](https://www.amazon.co.jp/dp/B00794TAUG)
   - [エリック・エヴァンスのドメイン駆動設計](https://www.amazon.co.jp/dp/B00GRKD6XU)
+
+- [「悪い方が良い」原則](https://note.mu/ruiu/n/n9948f0cc3ed3)
