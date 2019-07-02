@@ -95,6 +95,7 @@ Gems that are frequently used
   * [`dotenv-rails`](https://github.com/bkeepers/dotenv)
 * API
   * [`active_model_serializers`](https://github.com/rails-api/active_model_serializers) (It's not well maintained. [`fast_jsonapi`](https://github.com/Netflix/fast_jsonapi) can be an option. It's faster. [`jbuilder` is slow.](http://evanjmg.com/code/2016/03/20/Speed-Up-Rails-API.html))
+    * [Japanese article on Gems on JSON API.](https://note.mu/teitei_tk/n/nc6309350648a)
   * [`jwt`](https://github.com/jwt/ruby-jwt)
 
 ***
