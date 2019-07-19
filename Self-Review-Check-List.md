@@ -109,3 +109,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 
 #### References
 - [Sandi Metz' Rules For Developers](https://robots.thoughtbot.com/sandi-metz-rules-for-developers)
+
+#### Misc.
+- Consider using uuid as id (rails 5.0 or after)
+  - [easy with PostgreSQL](https://techracho.bpsinc.jp/hachi8833/2018_01_04/50565)
