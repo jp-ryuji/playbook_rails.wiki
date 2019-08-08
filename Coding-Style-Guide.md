@@ -1,6 +1,7 @@
 ### Ruby/Rails
 
 > You should use linter, such as rubocop (for ruby), and eslint and prettier (for JS), to comply with the coding styles. And integrate them with your editor.
+> There're Japanese version in each link.
 
 [Ruby Styleguide](https://github.com/bbatsov/ruby-style-guide)
 
