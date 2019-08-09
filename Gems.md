@@ -37,6 +37,7 @@ The followings are especially important/useful.
 - [sandi_meter](https://github.com/makaroni4/sandi_meter) Static analysis tool for checking Ruby code for Sandi Metz' rules
 - [rubycritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
   > It wraps around three static analysis gems - Reek (ruby code smells), Flay (code duplication detection) and Flog (ABC metrics).
+- [lograge](https://github.com/roidrage/lograge)
 
 ### Tips on gems
 
