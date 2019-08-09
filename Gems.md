@@ -1,13 +1,13 @@
 ### Useful gems with initial settings
 > There're notes on some of the PRs ([example](https://github.com/jp-ryuji/setup_rails/pull/5)). Read them carefully.
 
-  * [PR with setup_* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
+  * [PR with setup_* or set-up-* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
     - [ ] [Set up .ruby-version](https://github.com/jp-ryuji/setup_rails/pull/1)
     - [ ] [Set up slim](https://github.com/jp-ryuji/setup_rails/pull/4)
     - [ ] [Set up rspec and factory bot](https://github.com/jp-ryuji/setup_rails/pull/5)
     - [ ] [Set up capybara](https://github.com/jp-ryuji/setup_rails/pull/6)
     - [ ] [Set up bullet](https://github.com/jp-ryuji/setup_rails/pull/7)
-  * [PR with setup_* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
+  * [PR with setup_* or set-up-* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
     - [ ] [Set up rubocop and overcommit](https://github.com/jp-ryuji/twitter_clone_ruby/pull/10)
     - [ ] [Set up webpacker](https://github.com/jp-ryuji/twitter_clone_ruby/pull/14)
     - [ ] [Set up scss lint](https://github.com/jp-ryuji/twitter_clone_ruby/pull/19)
@@ -15,6 +15,7 @@
     - [ ] [Set up eslint](https://github.com/jp-ryuji/twitter_clone_ruby/pull/21)
     - [ ] [Set up bundler audit](https://github.com/jp-ryuji/twitter_clone_ruby/pull/25)
     - [ ] [Set up brakeman](https://github.com/jp-ryuji/twitter_clone_ruby/pull/26)
+    - [ ] [Set up lograge](https://github.com/jp-ryuji/twitter_clone_ruby/pull/320)
 
 The followings are especially important/useful.
 
