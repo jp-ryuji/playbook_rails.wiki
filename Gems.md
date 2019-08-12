@@ -4,7 +4,7 @@
   * [PR with setup_* or set-up-* in the setup_rails repository](https://github.com/jp-ryuji/setup_rails/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
     - [ ] [Set up .ruby-version](https://github.com/jp-ryuji/setup_rails/pull/1)
     - [ ] [Set up slim](https://github.com/jp-ryuji/setup_rails/pull/4)
-    - [ ] [Set up rspec and factory bot](https://github.com/jp-ryuji/setup_rails/pull/5)
+    - [ ] [Set up rspec and factory bot](https://github.com/jp-ryuji/setup_rails/pull/5) ※You should also set up `fuubar` .
     - [ ] [Set up capybara](https://github.com/jp-ryuji/setup_rails/pull/6)
     - [ ] [Set up bullet](https://github.com/jp-ryuji/setup_rails/pull/7)
   * [PR with setup_* or set-up-* in the twitter_clone_ruby repository](https://github.com/jp-ryuji/twitter_clone_ruby/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+setup)
