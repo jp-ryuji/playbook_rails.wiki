@@ -7,3 +7,9 @@ RubyのTimeオブジェクトは、データベースよりも高い精度のた
 expect(user.created_at.to_s).to be >= Time.current.to_s
 expect(user.created_at.to_i).to be >= Time.current.to_i
 ```
+
+以下、見直し。
+
+- expectの記述が、SUT（テスト対象システム）であるget :showの呼び出しよりも前になくてはならない。
+https://journal.sooey.com/254
+
