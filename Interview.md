@@ -49,3 +49,5 @@
   - 使うGem （rspec, factory_bot経験）
   - factory_bot の trait, transient は分かるか？ （※何か見てもらっても大丈夫）
   - テストは、いつもどんな感じで書く？
+
+- Railsは MVCフレームワークだが、足りていないものは？
