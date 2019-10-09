@@ -187,3 +187,6 @@ job.id_token
 
 * redirect_to post_url(@post) and return
 > https://api.rubyonrails.org/classes/ActionController/Redirecting.html
+
+* ActiveRecord で オブジェクト同士を==で比較した場合、id を比較している
+> https://qiita.com/YumaInaura/items/f8b946127f6ec888bbaf
