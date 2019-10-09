@@ -1,3 +1,5 @@
+# Useful Methods
+
 > There're lots of useful methods that are enhanced by ActiveSupport. You should check the following site, too.
 > 
 > http://guides.rubyonrails.org/active_support_core_extensions.html
@@ -180,3 +182,8 @@ job.id_token
 * size
 * to_sql
 * update_all
+
+# Useful Expressions
+
+* redirect_to post_url(@post) and return
+> https://api.rubyonrails.org/classes/ActionController/Redirecting.html
