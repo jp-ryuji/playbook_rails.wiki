@@ -122,7 +122,7 @@ Gems that are frequently used
 > You should refer to this when needed.
 
 ### Gems for refactoring
-- [traceroute](https://github.com/amatsuda/traceroute) A Rake task gem that helps you find the unused routes and controller actions for your Rails 3+ app
+- [https://github.com/evilmartians/terraforming-rails](https://github.com/evilmartians/terraforming-rails) Terraforming legacy Rails applications guides and tools
 - https://texta.pixta.jp/entry/2017/05/25/123845
 - https://techracho.bpsinc.jp/hachi8833/2019_09_30/81111
 
