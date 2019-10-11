@@ -128,7 +128,7 @@ Gems that are frequently used
 
 ### Gems for background jobs
 - sidekiq or resque
-  - sidekiqの方が圧倒的に使われているが、memory bloatの問題がある。
+  - sidekiqの方が圧倒的に使われているが、 [memory bloatの問題がある](https://jp.quora.com/purodakushon-no-Rails-sa-ba-no-riyou-memori-ga-hitasura-zouka-shi-tei-ku-you-na-kyodou-wo-kansoku-shita-toki-dou-taiou-suru-no-ga-yoi-desu-ka/answers/138690629?ch=10&share=e920d3fd&srid=54pHj)。
 
 ### Misc
 - [puma_worker_killer](https://github.com/schneems/puma_worker_killer) Automatically restart Puma cluster workers based on max RAM available
