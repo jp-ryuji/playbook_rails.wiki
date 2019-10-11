@@ -14,3 +14,5 @@
 - [「悪い方が良い」原則](https://note.mu/ruiu/n/n9948f0cc3ed3)
 
 - [TechRacho](https://techracho.bpsinc.jp/)
+
+- [Monitoring（サービス生死監視）](https://made.livesense.co.jp/entry/2017/08/16/080000)
