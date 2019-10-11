@@ -125,3 +125,6 @@ Gems that are frequently used
 - [traceroute](https://github.com/amatsuda/traceroute) A Rake task gem that helps you find the unused routes and controller actions for your Rails 3+ app
 - https://texta.pixta.jp/entry/2017/05/25/123845
 - https://techracho.bpsinc.jp/hachi8833/2019_09_30/81111
+
+### Misc
+- [puma_worker_killer](https://github.com/schneems/puma_worker_killer) Automatically restart Puma cluster workers based on max RAM available
