@@ -114,3 +114,12 @@ The goal of this is to help developers write **readable, maintainable and perfor
 #### Misc.
 - Consider using uuid as id (rails 5.0 or after)
   - [easy with PostgreSQL](https://techracho.bpsinc.jp/hachi8833/2018_01_04/50565)
+
+#### id_token（カラム）のルールについて
+- 外部キー以外で、`_id`という名前は使用しない。
+  - Rails の外部キーと被ることがある。開発者も、そうであることを予期（期待）するのが自然。値としても integer または bigint を期待する。
+- `_id`を使いたい場合 （外部サービスなどで提供されるキーで string のもの。例えば、`stripe_customer_id`や`transaction_id`など） は、 `id_token`または`xx_id_token`とする 。
+  - 例： `transaction_id` → `transaction_id_token`
+  - 例： StripeCustomerクラスに`stripe_customer_id`を追加したいと思った時は、`id_token`（unique）とする。
+- `id_token` or `xxx_id_token`自体が馴染みのある名称ではないので、そのクラスの中で一意に識別できるキーという共通認識を持つ必要がある。
+- リポジトリ全体でルールが統一されていないと効果が半減（または混乱の元？）になる。
