@@ -120,3 +120,6 @@ Gems that are frequently used
 
 ### [Ruby Gems and Tools for building CLI programs](https://lab.hookops.com/ruby-cli-gems.html)
 > You should refer to this when needed.
+
+### Gems for refactoring
+- [traceroute](https://github.com/amatsuda/traceroute) A Rake task gem that helps you find the unused routes and controller actions for your Rails 3+ app
