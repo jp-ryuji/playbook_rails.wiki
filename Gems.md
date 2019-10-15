@@ -22,7 +22,15 @@ The followings are especially important/useful.
 - [rspec](https://github.com/rspec/rspec) and [factory_bot](https://github.com/thoughtbot/factory_bot)
 - [capybara](https://github.com/teamcapybara/capybara)
 - [bullet](https://github.com/flyerhzm/bullet)
-- [rubocop](https://github.com/bbatsov/rubocop) and [rubocop-spec](https://github.com/rubocop-hq/rubocop-rspec)
+- [rubocop](https://github.com/bbatsov/rubocop)
+  ```
+  group :development do
+    gem 'rubocop', require: false
+    gem 'rubocop-performance', require: false
+    gem 'rubocop-rails', require: false
+    gem 'rubocop-rspec'
+  end
+  ```
 - [eslint](https://eslint.org/)
 - [slim_lint](https://github.com/sds/slim-lint)
 - [scss-lint](https://github.com/brigade/scss-lint) (You might want to think of using [Stylelint](https://www.npmjs.com/package/stylelint) instead)
