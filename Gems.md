@@ -97,7 +97,8 @@ Gems that are frequently used
 * file upload
   * [`carrierwave`](https://github.com/carrierwaveuploader/carrierwave)
     * https://infinum.co/the-capsized-eight/best-rails-image-uploader-paperclip-carrierwave-refile
-  * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak)
+    * (update) `ActiveStorage` might be the first option on Rails5.2 or later.
+  * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak. (updated) [It seems to be fixed.](https://watson.hatenablog.com/entry/2019/06/15/174638))
   * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official gem, [`aws-sdk-s3`](https://github.com/aws/aws-sdk-ruby))
     > Don't use aws-sdk if not needed. You can use aws-sdk-s3 though.
 * configuration
