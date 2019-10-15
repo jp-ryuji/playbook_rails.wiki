@@ -112,18 +112,30 @@ Gems that are frequently used
 ***
 
 ### Caution when you think of using gem
-* When you think of using gem, check the followings.
-  * Think twice when you think of using gem. It's easy, but ...
-    * It increases memory footprint.
-    * You might get stuck with upgrading ...
-      * Rails (Rails gets rid of backward compatibility easily)
-      * the gem itself (gem depends on other gems oftentimes).
-    * It could be blackbox if you don't understand the gem's behavior enough.
-    * The function depends on the gem, so it might not be easy to change the behavior. (And monkey patching to a gem is not recommended. Then you might get stuck with upgrading the gem.)
-  * Function (to see if it covers your needs. If the gem provides too many functions you don't need, you should implement the function yourself.) 
-  * Documents
-  * Star (to see if it's widely used/supported)
-  * Latest commit (to see if it's well maintained)
+#### Gemを使おうと思ったときには、以下のことを気にかけること。
+* Gemを使おうと思ったときには、一度考え直してみる。Gemを使えば簡単だが、しかし、、、
+  * メモリフットプリントが増える。
+  * アップグレード時にハマるかも。
+    * Railsのアップグレード時
+    * Gem自体のアップグレード時
+  * Gemの動作をきちんと理解していないと、ブラックボックスになりうる。
+  * 動作はGem任せなので、ちょっとした変更が難しくなることも （Gemにモンキーパッチを当てることは止めたほうがいい。Gemのアップグレード時に苦労する）。
+* 機能はニーズを満たしているか？逆に、Gemの機能がニーズに対して過大な場合は、自分で実装することも考える。
+* ドキュメントはよく書かれているか？
+* Githubの `Used by`、`Star`の数と、`Latest commit`（メンテナンスされているか）。
+
+#### When you think of using gem, check the followings.
+* Think twice when you think of using gem. It's easy, but ...
+  * It increases memory footprint.
+  * You might get stuck with upgrading ...
+    * Rails (Rails gets rid of backward compatibility easily)
+    * the gem itself (gem depends on other gems oftentimes).
+  * It could be blackbox if you don't understand the gem's behavior enough.
+  * The function depends on the gem, so it might not be easy to change the behavior. (And monkey patching to a gem is not recommended. Then you might get stuck with upgrading the gem.)
+* Function (to see if it covers your needs. If the gem provides too many functions you don't need, you should implement the function yourself.) 
+* Documents
+* Star (to see if it's widely used/supported)
+* Latest commit (to see if it's well maintained)
 
 ***
 
