@@ -33,3 +33,25 @@
 [JavaScript Styleguide (ES2015 (ES6)) by Airbnb (Japanese)](http://mitsuruog.github.io/javascript-style-guide/)
 
 [JavaScript Styleguide (ES5) by Airbnb](https://github.com/airbnb/javascript/tree/es5-deprecated/es5)
+
+---
+
+チーム開発
+
+■チームとしてコーディング規約を定めて、チームメンバーはアサイン時に読んでおく。Ruby/Rails/Rspecに関して、先立つものとしては以下。そのまま使っても良い。改変分、追加分はドキュメントとして残す（要READMEからリンク）。
+```
+- Ruby/Rails
+  - https://github.com/fortissimo1997/ruby-style-guide/blob/japanese/README.ja.md
+  - https://github.com/satour/rails-style-guide/blob/master/README-jaJA.md
+- rspec
+  - https://github.com/rubocop-hq/rspec-style-guide
+  - http://www.betterspecs.org/jp/
+
+※コメントについては、以下で触れられています。「NOTE」や「コメントアウトの指示」については書かれていないので、追加分とするのが良いかも。
+https://github.com/fortissimo1997/ruby-style-guide/blob/japanese/README.ja.md#%E6%B3%A8%E9%87%88
+```
+
+■linter（Ruby では rubucop） + hook（overcommit など）を使って、コーディング規約を遵守する（※今の org で rubocop を適応すると大量の違反が出ると思うが、autocorrect で直せるところだけ直し、今後の開発はコーディング規約を遵守でも有りかも）。
+
+■ `.github/PULL_REQUEST_TEMPLATE.md` を作って、PRレビュー依頼時にレビューアーに共有すべき内容、及び自己チェックを行う。以下は私が過去に使っていたものです。「チェックリスト」部分は、プロジェクトメンバーの成熟度で違って来ます。例えば model, controller 毎に、もっと詳細にチェックリストを作っていたこともありますし（※オフショア開発時）、もっと項目が少なかったこともあります。
+ある程度経験があるメンバーでも、凡ミスを防ぐためにあっていいと思っています。
