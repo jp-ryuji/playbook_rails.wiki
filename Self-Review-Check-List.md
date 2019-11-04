@@ -123,4 +123,4 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - 例： `transaction_id` → `transaction_id_token`
   - 例： StripeCustomerクラスに`stripe_customer_id`を追加したいと思った時は、`id_token`（unique）とする。
 - `id_token` or `xxx_id_token`自体が馴染みのある名称ではないので、そのクラスの中で一意に識別できるキーという共通認識を持つ必要がある。
-- リポジトリ全体でルールが統一されていないと効果が半減（または混乱の元？）になる。
+- リポジトリ全体でルールが統一されていないと効果が半減（または混乱の元？）する。
