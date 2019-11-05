@@ -29,7 +29,8 @@ The goal of this is to help developers write **readable, maintainable and perfor
     > There are only two hard things in Computer Science: 
     > `cache invalidation` and `naming things`.
     > -- Phil Karlton
-  - [ ] Are the scope of variables appropriate? (e.g. local variable, instance variable)
+  - [ ] Are the scope of variables appropriate? (e.g. local variable, instance variable, class instance variable)
+    > Bear in mind that class instance variables are not thread safe.
   - [ ] Does the code follow [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle)?
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
     - [This article](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction) might help you think when you refactor your code. 
