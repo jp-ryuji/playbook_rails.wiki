@@ -87,6 +87,8 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Organized appropriately?
     - [How DHH Organizes His Rails Controllers](http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/)
     - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
+  - [ ] Can only permitted user (e.g. `current_user` and/or `admin`) do CRUD operations to their possessions?
+    > Say there're user A and B. A shouldn't be able to destroy B's stuff.
 
 ### Views / Helpers
   - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or [View Objects](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/))
