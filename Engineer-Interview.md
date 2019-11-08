@@ -60,7 +60,7 @@
   - [リファクタリングのお題として使えるかも](https://tech.medpeer.co.jp/entry/2019/05/08/180000)
   - admin画面（検索画面）を作る時の例を聞く。
 
-- SOLID
+- [SOLID](https://techracho.bpsinc.jp/hachi8833/2019_05_09/62314)
   - 実コードを元にする。
   - リファクタリングしてもらう。
 
