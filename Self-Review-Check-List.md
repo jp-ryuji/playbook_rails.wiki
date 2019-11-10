@@ -32,6 +32,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [ ] Are the scope of variables appropriate? (e.g. local variable, instance variable, class instance variable)
     > Bear in mind that class instance variables are not thread safe.
   - [ ] Does the code follow [SOLID](https://ja.wikipedia.org/wiki/SOLID)?
+    - [Reference articles (Japanese and English)](https://techracho.bpsinc.jp/hachi8833/2018_03_27/54130)
   - [ ] No code duplication? (Or comply with [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))?)
     - [This article](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction) might help you think when you refactor your code. 
   - [ ] No [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming))?
