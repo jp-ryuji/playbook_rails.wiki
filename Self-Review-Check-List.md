@@ -21,7 +21,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 - [ ] Correct every feedback you got?
   > You should correct not only the line where you've got feedback, but also the same/similar code in other lines. 
 - [ ] No unnecessary comment?
-  > The basic rule is that never write comment (= Code should be clear enough without comment). But you can write comments when needed.
+  > Code should be clear enough without comments. But you can write comments when needed.
 - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
 
 ### General
