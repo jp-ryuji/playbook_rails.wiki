@@ -24,6 +24,9 @@ The goal of this is to help developers write **readable, maintainable and perfor
   > Code should be clear enough without comments. But you can write comments when needed.
 - [ ] Write annotation comments where necessary? (such as `TODO` / `NOTE` / `FIXME` / `OPTIMIZE`)
 
+### Documents
+- [ ] Did you leave notes on `README`, under `docs` or `wiki` about what other developers should know.
+
 ### General
 - [ ] Are variable and method names self-explaining?
   > There are only two hard things in Computer Science: 
