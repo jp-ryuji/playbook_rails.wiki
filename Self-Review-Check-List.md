@@ -92,7 +92,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
   - [How DHH Organizes His Rails Controllers](http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/)
   - [DHHはどのようにRailsのコントローラを書くのか (Japanese version of the link above)](https://postd.cc/how-dhh-organizes-his-rails-controllers/)
 
-### Securities (mainly secured in controllers)
+### Securities (mainly secured in controllers including API)
 - [ ] Can only permitted users (e.g. `current_user` and/or `admin`) do CRUD operations to their possessions?
   > Say there're user A and B. A shouldn't be able to destroy B's stuff.
 - [ ] When accessing secret information, is login required and the content encrypted?
