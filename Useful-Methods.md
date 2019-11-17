@@ -190,3 +190,9 @@ job.id_token
 
 * ActiveRecord で オブジェクト同士を==で比較した場合、id を比較している
 > https://qiita.com/YumaInaura/items/f8b946127f6ec888bbaf
+
+---
+
+- helper_method
+
+- module_function
