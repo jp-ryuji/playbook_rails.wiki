@@ -46,6 +46,7 @@ The followings are especially important/useful.
 - [rubycritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
   > It wraps around three static analysis gems - Reek (ruby code smells), Flay (code duplication detection) and Flog (ABC metrics).
 - [lograge](https://github.com/roidrage/lograge)
+- [rack-cors](https://github.com/cyu/rack-cors) - Rack Middleware for handling Cross-Origin Resource Sharing (CORS), which makes cross-origin AJAX possible.
 
 ### Tips on gems
 
