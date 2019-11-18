@@ -23,6 +23,9 @@ https://pganalyze.com/blog/efficient-graphql-queries-in-ruby-on-rails-and-postgr
 cache
 http://mgiroux.me/2016/graphql-query-caching-with-rails/
 
+pagination
+https://qiita.com/gipcompany/items/ffee8cf0b1522a741e12
+
 
 遅延評価する必要がある
 
