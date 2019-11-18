@@ -196,3 +196,5 @@ job.id_token
 - helper_method
 
 - module_function
+
+- [ActiveSupport::MessageEncryptor](https://api.rubyonrails.org/v5.2.3/classes/ActiveSupport/MessageEncryptor.html)
