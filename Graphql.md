@@ -1,6 +1,9 @@
-記事
+# 記事
 https://employment.en-japan.com/engineerhub/entry/2018/12/26/103000
 https://qiita.com/vsanna/items/031aa5a17a2f284eb65d
+
+N + 1
+http://blog.rstankov.com/dealing-with-n-1-with-graphql-part-1/
 
 
 # Gems
