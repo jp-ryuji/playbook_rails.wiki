@@ -9,5 +9,8 @@
 # Resource Limitation
 - https://developer.github.com/v4/guides/resource-limitations/
 
+# Books
+- https://www.oreilly.co.jp//books/9784873118932/
+
 # Misc.
 https://github.com/prisma-labs/graphql-playground
