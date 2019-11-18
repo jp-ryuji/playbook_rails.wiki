@@ -49,11 +49,7 @@ The followings are especially important/useful.
 
 ### Tips on gems
 
-You can see which gem is popular, well maintained, etc.
-* https://github.com/markets/awesome-ruby
-* https://www.ruby-toolbox.com
-* https://ruby.libhunt.com/
-* https://github.com/hothero/awesome-rails-gem
+https://qiita.com/luigiii/items/4223e929a97bd56bf743#gems
 
 There’re some options (gems) that are better than the default ones (But they can change as the time passes by).
 * Database
