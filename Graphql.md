@@ -8,6 +8,19 @@ https://qiita.com/vsanna/items/031aa5a17a2f284eb65d
 N + 1
 http://blog.rstankov.com/dealing-with-n-1-with-graphql-part-1/
 
+GraphQL::Batchでは、Loaderというデータを取得するためのクラスを作って使うことが想定されています。これは、Facebookが開発しているDataLoaderでの考えかたが元となっています。Loaderがbatchingでデータを取得するときは、load 関数でレコードのキーを複数受け取り、複数レコードを解決するpromiseを返します
+https://github.com/graphql/dataloader
+
+
+graphql-batch の使い方
+https://pganalyze.com/blog/efficient-graphql-queries-in-ruby-on-rails-and-postgres
+
+cache
+http://mgiroux.me/2016/graphql-query-caching-with-rails/
+
+
+遅延評価する必要がある
+
 
 # Gems
 ## N+1
@@ -116,4 +129,11 @@ Follower (last 3)
 /users/<id>（※不要なデータが返される）
 /users/<id>/posts
 /users/<id>/followers
+```
+
+graphql_ruby_demo（完成させる）
+app/graphql/types/address_type.rb
+```
+# NOTE: The following is old implementation before v1.8.0. Then, use `postal_code` intead of `postalCode` in queries.
+# Types::AddressType = GraphQL::ObjectType.define do
 ```
