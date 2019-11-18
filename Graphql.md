@@ -1,3 +1,8 @@
+## AuthToken
+https://github.com/howtographql/graphql-ruby/commit/8322f163f0be5362d8649df3c6c336127fbf41ac
+https://github.com/howtographql/graphql-ruby/blob/master/app/models/auth_token.rb
+
+
 # startbahn のコード
 https://github.com/startbahn/startbahn/pull/2814
 
