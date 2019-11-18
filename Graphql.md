@@ -1,3 +1,8 @@
+記事
+https://employment.en-japan.com/engineerhub/entry/2018/12/26/103000
+https://qiita.com/vsanna/items/031aa5a17a2f284eb65d
+
+
 # Gems
 ## N+1
 N + 1（クライアント側でリクエストが決まる）※動的に includes をつけるのも簡単にはできそうにない。
