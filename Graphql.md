@@ -14,3 +14,32 @@
 
 # Misc.
 https://github.com/prisma-labs/graphql-playground
+
+--- 
+
+- Overfetching: （RESTとは異なり）不要なデータ（カラム）をダウンロードする必要がない。
+クライアントが指定したデータが取得できる。
+- Underfetching: N+1通信をする必要がない。
+
+Mutations
+データ作成
+データ更新
+データ削除
+
+認証
+
+キャッシュ（クライアント、サーバー）
+
+method on the type (named as the field), which accepts arguments and can access object and context
+
+型がある。
+Object & Scalar Types
+String, Int, Float, Boolean, and ID.
+ User or Post types
+
+エラー処理
+
+https://github.com/howtographql/howtographql/tree/master/content/backend/graphql-ruby
+
+コード例
+https://github.com/howtographql/graphql-ruby
