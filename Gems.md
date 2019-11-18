@@ -96,6 +96,10 @@ Gems that are frequently used
     * https://infinum.co/the-capsized-eight/best-rails-image-uploader-paperclip-carrierwave-refile
     * (update) `ActiveStorage` might be the first option on Rails5.2 or later.
   * [`minimagick`](https://github.com/minimagick/minimagick) (Don’t use rmagick since it’s notorious for memory-leak. (updated) [It seems to be fixed.](https://watson.hatenablog.com/entry/2019/06/15/174638))
+    > https://watson.hatenablog.com/entry/2019/06/15/174638
+    > 
+    > ImageMagick + RMagick のメモリリーク問題は、上記で改修されたとは書かれています（試したことないですが）。
+    > RMagickは長らく非推奨だったと思うので、minimagick（+ ImageMagick）使っていました。
   * [`fog-aws`](https://github.com/fog/fog-aws) (or AWS official gem, [`aws-sdk-s3`](https://github.com/aws/aws-sdk-ruby))
     > Don't use aws-sdk if not needed. You can use aws-sdk-s3 though.
 * configuration
