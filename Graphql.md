@@ -142,3 +142,24 @@ app/graphql/types/address_type.rb
 # NOTE: The following is old implementation before v1.8.0. Then, use `postal_code` intead of `postalCode` in queries.
 # Types::AddressType = GraphQL::ObjectType.define do
 ```
+
+--- 
+
+Graphqlの基本的な使い方を理解するハンズオン・マテリアルとしては良かったもの（Ruby版）。
+https://www.howtographql.com/graphql-ruby/0-introduction/
+以下、コンテンツ。
+```
+Queries
+Mutations
+Authentication
+Connecting Nodes
+Error Handling
+Filtering
+Pagination
+```
+書かれていないこと。
+```
+- Relay client用のpagination（cursor-based pagination）
+- N+1の対応方法
+- サーバサイドキャッシュ
+```
