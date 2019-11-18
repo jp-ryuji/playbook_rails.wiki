@@ -2,6 +2,13 @@
 - Write tests first to make sure that the code works as expected.
 
 ## Useful gems
+### 不要なコードを検出するのに有益なGem
+- [Traceroute](https://github.com/amatsuda/traceroute) - A Rake task gem that helps you find the unused routes and controller actions for your Rails 3+ app
+- [debride](https://github.com/seattlerb/debride) - Analyze code for potentially uncalled / dead methods, now with auto-removal.
+- [FactoryTrace](https://github.com/djezzzl/factory_trace) - Simple tool to maintain factories and traits from FactoryBot
+- [Coverband](https://github.com/danmayer/coverband) - Ruby production code coverage collection and reporting (line of code usage) 
+  > Stagingや本番環境に入れて、デッドコードを検出する。
+
 ### Ruby/Rails
 - [scientist](https://github.com/github/scientist) A Ruby library for carefully refactoring critical paths.
 - [suture](https://github.com/testdouble/suture) A Ruby gem that helps you refactor your legacy code
