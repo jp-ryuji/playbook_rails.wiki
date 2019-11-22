@@ -22,6 +22,7 @@
 - データ （個人情報） が Google 管理下になるのは一定安心？
 - 認証メールのfromは、独自ドメインの設定をすれば変更可能。
 - 認証メール本文の変更は不可能。
+- [アクション リンク URL をカスタマイズする](https://support.google.com/firebase/answer/7000714) 場合、「メールアドレスの確認」、「パスワードの再設定」、「メールアドレスの変更」の全てのアクションURL（ `https://fabburger-development.firebaseapp.com/__/auth/action?mode=<mode(e.g. resetPassword)>&oobCode=<oobCode>` ）が変更される。但し、変更したくないものは、リダイレクトで対応可能かも。
 
 ### 運用
 - 認証が済んでいないメールアドレスの処置
