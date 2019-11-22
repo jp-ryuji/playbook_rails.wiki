@@ -47,6 +47,7 @@ The followings are especially important/useful.
   > It wraps around three static analysis gems - Reek (ruby code smells), Flay (code duplication detection) and Flog (ABC metrics).
 - [lograge](https://github.com/roidrage/lograge)
 - [rack-cors](https://github.com/cyu/rack-cors) - Rack Middleware for handling Cross-Origin Resource Sharing (CORS), which makes cross-origin AJAX possible.
+- [email_validator](https://github.com/balexand/email_validator) - An email validator for Rails.
 
 ### Tips on gems
 
