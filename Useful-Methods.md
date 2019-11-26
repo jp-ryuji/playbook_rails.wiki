@@ -198,3 +198,25 @@ job.id_token
 - module_function
 
 - [ActiveSupport::MessageEncryptor](https://api.rubyonrails.org/v5.2.3/classes/ActiveSupport/MessageEncryptor.html)
+
+- with_indifferent_access
+```
+providers = {
+  facebook: {
+    formal: 'Facebook',
+    id: 'facebook.com'
+  }
+}.with_indifferent_access
+
+> providers[:facebook]
+=> {
+    "formal" => "Facebook",
+        "id" => "facebook.com"
+}
+
+> providers['facebook']
+=> {
+    "formal" => "Facebook",
+        "id" => "facebook.com"
+}
+```
