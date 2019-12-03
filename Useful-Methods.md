@@ -26,6 +26,26 @@
   >
   > Use `map` when you want to get an array. Otherwise, use `each`. Differentiate them.
 * each_with_object (Rubocop suggests using each_with_object instead of `reduce` / `inject` )
+```ruby
+  def self.providers
+    {
+      email: {
+        formal: 'Email',
+        id: 'email'
+      },
+      facebook: {
+        formal: 'Facebook',
+        id: 'facebook.com'
+      }
+    }.with_indifferent_access
+  end
+
+> ExternalAccount.providers.reduce({}) { |h, (k, v)| h[v[:id]] = k; h }
+=> {"email"=>"email", "facebook.com"=>"facebook"}
+
+> ExternalAccount.providers.each_with_object({}) { |(k, v), h | h[v[:id]] = k }
+=> {"email"=>"email", "facebook.com"=>"facebook"}
+```
 
 * keys
 * values
