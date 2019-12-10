@@ -100,6 +100,9 @@ The goal of this is to help developers write **readable, maintainable and perfor
 ### Views / Helpers
 - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or [View Objects](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/))
 
+### Avoid Bad Parts
+- [ ] Avoid `accepts_nested_attributes_for`? ([see](https://github.com/rails/rails/pull/26976#discussion_r87855694))
+
 ### APIs (Rest APIs)
 - [ ] Do they have versioned namespaces, such as `v1`?
 - [ ] Use cache (conditional get and/or middleware such as Redis) properly?
