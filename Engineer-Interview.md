@@ -125,6 +125,14 @@ https://www.tullys.co.jp/menu
 ### ログ
 #### 2019/1２/10
 - テクノブレーン 原木さん
+```
+- 300件必要かを確認。件数減らすとかpaginationする。
+- SQL index（結合部分）やsort。
+- module化（concern）
+- MVC → 足りていないことはない。
+- helperに書く。
+- SQLの発行数（N+1等）
+```
 
 #### 2019/11/15
 - merge
