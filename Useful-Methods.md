@@ -1,3 +1,31 @@
+# ActiveRecord
+```ruby
+class Catalog < ApplicationRecord
+  has_many :channels, through: :channel_catalogs
+end
+
+class Channel < ApplicationRecord
+  has_many :catalogs, through: :channel_catalogs
+end
+
+channel = Channel.last
+channel.catalogs = Catalog.first(2)
+
+# レコードがある時は、同じ挙動。
+Channel.find_by(id: 17).catalogs.pluck(:id)
+=> [1, 2]
+Catalog.joins(:channels).merge(Channel.where(id: 17)).pluck(:id)
+=> [1, 2]
+
+# レコードが無い時に、挙動が変わる。nilの時にNoMethodErrorになるか、[]が返るか。
+Channel.find_by(id: 100).catalogs.pluck(:id)
+NoMethodError: undefined method `catalogs' for nil:NilClass
+Channel.find_by(id: 100)&.catalogs&.pluck(:id)
+=> nil
+Catalog.joins(:channels).merge(Channel.where(id: 100)).pluck(:id)
+=> []
+```
+
 # Useful Methods
 
 > There're lots of useful methods that are enhanced by ActiveSupport. You should check the following site, too.
