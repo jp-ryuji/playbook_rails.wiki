@@ -1,4 +1,5 @@
 # ActiveRecord
+- merge
 ```ruby
 class Catalog < ApplicationRecord
   has_many :channels, through: :channel_catalogs
