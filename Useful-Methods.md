@@ -28,6 +28,16 @@ Channel.find_by(id: 100)&.catalogs&.pluck(:id)
 
 Catalog.joins(:channels).merge(Channel.where(id: 100)).pluck(:id)
 => []
+
+
+# 期待動作する時のSQL
+> Catalog.joins(:channels).merge(Channel.where(id: 17)).to_sql
+=> "SELECT `catalogs`.* FROM `catalogs` INNER JOIN `channel_catalogs` ON `channel_catalogs`.`catalog_id` = `catalogs`.`id` AND (`channel_catalogs`.`request_status` = 20 OR `channel_catalogs`.`request_status` IS NULL) INNER JOIN `channels` ON `channels`.`id` = `channel_catalogs`.`channel_id` WHERE `channels`.`id` = 17"
+
+# 期待動作しない時のSQL
+> Channel.joins(:fairs).merge(Fair.where(id: 17)).to_sql
+=> "SELECT `channels`.* FROM `channels` INNER JOIN `channel_fairs` ON `channel_fairs`.`channel_id` = `channels`.`id` INNER JOIN `channels` `fairs_channels` ON `fairs_channels`.`id` = `channel_fairs`.`fair_id` AND `fairs_channels`.`type` IN ('Fair') WHERE `channels`.`type` IN ('Fair') AND `channels`.`id` = 17"
+
 ```
 
 # Useful Methods
