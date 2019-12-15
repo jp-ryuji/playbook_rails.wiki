@@ -73,6 +73,7 @@ https://www.tullys.co.jp/menu
 - 普段、テストを書いているか？
   - 使うGem （rspec, factory_bot経験）
   - factory_bot の trait, transient は分かるか？ （※何か見てもらっても大丈夫）
+  - テストのdescription（`context`の内容）は、英語で書いているか？書けるか？
 
 - Railsは MVCフレームワークだが、足りていないものは？
 
