@@ -13,6 +13,7 @@
     * （簡易な方法）HTTPのRefererを取得し照合することによって外部サイトからの不正なPOSTを判別できる。
       * 第三者のサイトから、Refererを偽造したPOSTを送信させることは不可能であるため、Referer値をチェックすることで不正な送信を検出できる。
       * 中にはHTTP Refererを出力しないブラウザも存在する。
+    * SPAだけなら、CORSでも対応可能（※自身のOriginからのみリクエストを受け付ける）。しかし、ネイティブアプリがあると使えない。
 * Session Hijack
 * XSS
 * HTTP Header Injection
