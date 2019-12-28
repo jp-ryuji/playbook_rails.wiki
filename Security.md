@@ -6,8 +6,9 @@
 * Session Hijack
 * XSS
 
-* Cross Domain Access Control
+* Same Origin Policy / Cross Domain Access Control
 * cookie
+
 
 ### References
 
