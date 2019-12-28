@@ -1,4 +1,5 @@
-### Understand the basic things (説明、例、対策付きで)
+### Understand the basic things
+※説明、例、対策付きで
 
 * SQL Injection
 * CSRF
