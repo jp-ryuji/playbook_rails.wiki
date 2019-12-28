@@ -24,9 +24,10 @@
   * Access-Control-Allow-Origin: your-web-site （`*` とした場合は、全てのドメインにリソースを許可する）
   * Access-Control-Allow-Headers: Content-Type
 * cookie（browserのデータ保存領域）
-  * Use http only flag to avoid XSS attacks
+  * クライアント側にデータを持つため、複数サーバ環境下でも問題ない。
   * Railsでは、機密データ保存のために署名済みcookie jarと暗号化cookie jarを利用することもできます。
     * https://api.rubyonrails.org/classes/ActionDispatch/Cookies/ChainedCookieJars.html#method-i-encrypted
+  * Use http only flag to avoid XSS attacks
 * session
   * RailsではCookieがデフォルトで使われ、かつRailsでの推奨セッションストアでもある。
   * DBやKVSなどに変更することも可能。
