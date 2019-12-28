@@ -22,7 +22,7 @@
   * Access-Control-Allow-Headers: Content-Type
 * cookie（browserのデータ保存領域）
   * Use http only flag to avoid XSS attacks
-  * （Railsの話）cookieデータは改竄防止のために暗号署名が与えられています。さらにcookie自身も暗号化されているので、内容を他人に読まれないようになっています。
+  * Railsでは、機密データ保存のために署名済みcookie jarと暗号化cookie jarを利用することもできます。
 * session
   * RailsではCookieがデフォルトで使われ、かつRailsでの推奨セッションストアでもある。
   * DBやKVSなどに変更することも可能。
