@@ -24,7 +24,7 @@
 * cookie（browserのデータ保存領域）
   * Use http only flag to avoid XSS attacks
 * session
-  * Railsではセッションを管理するためにcookieを利用する（デフォルト）。
+  * RailsではCookieがデフォルトで使われ、かつRailsでの推奨セッションストアでもある。
   * DBやKVSなどに変更することも可能。
 
 * XHR（XMLHttpRequest）
