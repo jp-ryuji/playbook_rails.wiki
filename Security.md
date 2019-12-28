@@ -9,7 +9,7 @@
 * SQL Injection
 * CSRF （Anti CSRF tokens)
   * 防ぎ方
-    * formをHTTP GETする際に、暗号論的擬似乱数値（いわゆるnonce）を、Cookie値またはセッション、およびformのhidden値として発行し、HTTP POST時にその両者の値の同一性を検証する。
+    * formをHTTP GETする際に、暗号論的擬似乱数値（いわゆるnonce）を、Cookie値またはセッション、およびformのhidden値として発行し、HTTP POST時にその両者の値の同一性を検証する（in every POST, PUT and DELETE request）。
     * （簡易な方法）HTTPのRefererを取得し照合することによって外部サイトからの不正なPOSTを判別できる。
       * 第三者のサイトから、Refererを偽造したPOSTを送信させることは不可能であるため、Referer値をチェックすることで不正な送信を検出できる。
       * 
