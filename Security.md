@@ -13,7 +13,7 @@
   * Access-Control-Allow-Origin: your-web-site
   * Access-Control-Allow-Headers: Content-Type
 * cookie
-
+* session
 
 ### References
 
