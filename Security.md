@@ -10,6 +10,7 @@
     * formをHTTP GETする際に、暗号論的擬似乱数値（いわゆるnonce）を、Cookie値またはセッション、およびformのhidden値として発行し、HTTP POST時にその両者の値の同一性を検証する。
 * Session Hijack
 * XSS
+* HTTP Header Injection
 
 * CORS / Same Origin Policy / Cross Domain Access Control
   * Access-Control-Allow-Origin: your-web-site
