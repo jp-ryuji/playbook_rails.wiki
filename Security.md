@@ -21,6 +21,7 @@
   * Access-Control-Allow-Origin: your-web-site
   * Access-Control-Allow-Headers: Content-Type
 * cookie（browserのデータ保存領域）
+  * Use http only flag to avoid XSS attacks
 * session
   * Railsではセッションを管理するためにcookieを利用する（デフォルト）。
   * DBやKVSなどに変更することも可能。
