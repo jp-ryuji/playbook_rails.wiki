@@ -19,6 +19,8 @@
 
 * XHR（XMLHttpRequest）
 
+* Social Engineering
+
 ### References
 
 * http://guides.rubyonrails.org/security.html
