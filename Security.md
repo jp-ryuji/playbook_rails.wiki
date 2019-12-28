@@ -2,7 +2,7 @@
 ※説明、例、対策付きで
 
 * SQL Injection
-* CSRF
+* CSRF （Anti CSRF tokens)
 * Session Hijack
 * XSS
 
