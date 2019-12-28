@@ -7,6 +7,7 @@
 * XSS
 
 * Cross Domain Access Control
+* cookie
 
 ### References
 
