@@ -23,6 +23,7 @@
 * cookie（browserのデータ保存領域）
   * Use http only flag to avoid XSS attacks
   * Railsでは、機密データ保存のために署名済みcookie jarと暗号化cookie jarを利用することもできます。
+    * https://api.rubyonrails.org/classes/ActionDispatch/Cookies/ChainedCookieJars.html#method-i-encrypted
 * session
   * RailsではCookieがデフォルトで使われ、かつRailsでの推奨セッションストアでもある。
   * DBやKVSなどに変更することも可能。
