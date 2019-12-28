@@ -12,8 +12,10 @@
 * CORS / Same Origin Policy / Cross Domain Access Control
   * Access-Control-Allow-Origin: your-web-site
   * Access-Control-Allow-Headers: Content-Type
-* cookie
+* cookie（browserのデータ保存領域）
 * session
+  * Railsではセッションを管理するためにcookieを利用する（デフォルト）。
+  * DBやKVSなどに変更することも可能。
 
 ### References
 
