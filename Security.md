@@ -1,3 +1,6 @@
+### 前提
+* HTTPはｓtateless
+
 ### Understand the basic things
 ※説明、例、対策付きで
 
