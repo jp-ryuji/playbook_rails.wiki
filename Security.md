@@ -6,6 +6,8 @@
 * Session Hijack
 * XSS
 
+* Cross Domain Access Control
+
 ### References
 
 * http://guides.rubyonrails.org/security.html
