@@ -34,6 +34,7 @@
 
 * http://guides.rubyonrails.org/security.html
 * https://railsguides.jp/security.html (Japanese)
+* https://www.ipa.go.jp/security/vuln/websecurity.html
 * OWASP Top 10 Web Application Security Risk
 
 ### References (videos)
