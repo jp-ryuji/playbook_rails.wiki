@@ -6,7 +6,9 @@
 * Session Hijack
 * XSS
 
-* Same Origin Policy / Cross Domain Access Control
+* CORS / Same Origin Policy / Cross Domain Access Control
+  * Access-Control-Allow-Origin: your-web-site
+  * Access-Control-Allow-Headers: Content-Type
 * cookie
 
 
