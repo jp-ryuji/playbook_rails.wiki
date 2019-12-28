@@ -1,5 +1,6 @@
 ### 前提
 * HTTPはｓtateless
+* SPA時の対応を調べる
 
 ### Understand the basic things
 ※説明、例、対策付きで
