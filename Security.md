@@ -6,6 +6,7 @@
 
 * SQL Injection
 * CSRF （Anti CSRF tokens)
+  * FormをHTTP GETする際に、暗号論的擬似乱数値（いわゆるnonce）を、Cookie値またはセッション、およびformのhidden値として発行し、HTTP POST時にその両者の値の同一性を検証する。
 * Session Hijack
 * XSS
 
