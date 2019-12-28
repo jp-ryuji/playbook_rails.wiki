@@ -18,6 +18,7 @@
 * HTTP Header Injection
 
 * CORS / Same Origin Policy / Cross Domain Access Control
+  * 同一オリジンの条件は、「プロトコル、ホスト名、ポート番号」が一致する事。
   * Access-Control-Allow-Origin: your-web-site
   * Access-Control-Allow-Headers: Content-Type
 * cookie（browserのデータ保存領域）
