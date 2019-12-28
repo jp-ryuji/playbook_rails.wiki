@@ -16,7 +16,7 @@
 * XSS
 * HTTP Header Injection
 
-* CORS / Same Origin Policy / Cross Domain Access Control
+* [CORS](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS) / Same Origin Policy / Cross Domain Access Control
   * 同一オリジンの条件は、「プロトコル、ホスト名、ポート番号」が一致する事。
   * [プリフライトリクエスト](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS#Preflighted_requests)
   * Access-Control-Allow-Origin: your-web-site
