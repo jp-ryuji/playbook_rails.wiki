@@ -17,6 +17,8 @@
   * Railsではセッションを管理するためにcookieを利用する（デフォルト）。
   * DBやKVSなどに変更することも可能。
 
+* XHR（XMLHttpRequest）
+
 ### References
 
 * http://guides.rubyonrails.org/security.html
