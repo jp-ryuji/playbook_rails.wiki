@@ -31,6 +31,7 @@
 * session
   * RailsではCookieがデフォルトで使われ、かつRailsでの推奨セッションストアでもある。
   * DBやKVSなどに変更することも可能。
+  * ログアウトボタンを付ける
 
 * XHR（XMLHttpRequest）
 
