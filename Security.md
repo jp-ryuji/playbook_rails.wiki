@@ -28,6 +28,7 @@
   * Railsでは、機密データ保存のために署名済みcookie jarと暗号化cookie jarを利用することもできます。
     * https://api.rubyonrails.org/classes/ActionDispatch/Cookies/ChainedCookieJars.html#method-i-encrypted
   * [Railsでは、暗号化cookieや署名済みcookieの設定をローテーションが可能](https://railsguides.jp/security.html#%E6%9A%97%E5%8F%B7%E5%8C%96cookie%E3%82%84%E7%BD%B2%E5%90%8D%E6%B8%88%E3%81%BFcookie%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%82%92%E3%83%AD%E3%83%BC%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%99%E3%82%8B)
+  * cookieには最小限の情報だけを保存する。機密情報は保存しない。
   * Use http only flag to avoid XSS attacks
 * session
   * RailsではCookieがデフォルトで使われ、かつRailsでの推奨セッションストアでもある。
