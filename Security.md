@@ -2,6 +2,7 @@
 * HTTPはstateless
 * SPA時の対応を調べる
 * 暗号化する
+* nonceを使う
 
 ### Understand the basic things
 ※説明、例、対策付きで
