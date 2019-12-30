@@ -1,5 +1,5 @@
 ### 前提
-* HTTPはｓtateless
+* HTTPはstateless
 * SPA時の対応を調べる
 * 暗号化する
 
