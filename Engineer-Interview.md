@@ -86,6 +86,13 @@ https://www.tullys.co.jp/menu
 - DDD
 - デメテルの法則
 
+#### 質問（パターン4: DB設計）
+
+- 多対多のリレーションで、中間テーブルの作り方（Railsに関わらない）
+  - model: StudentとCourse
+  - student has_many courses
+  - course has_many students
+
 ### 技術以外の質問
 
 - 希望
