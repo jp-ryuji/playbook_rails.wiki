@@ -46,6 +46,7 @@ https://www.tullys.co.jp/menu
   jbuilderを使っている。
   - index
   - N+1
+  - 不要なカラムへのselect
   - jbuilder遅い
   - pagination
   - JSON parserが遅い
