@@ -48,6 +48,9 @@ https://www.tullys.co.jp/menu
   - N+1
   - jbuilder遅い
   - pagination
+  - JSON parserが遅い
+  - 画像が重い
+  - 画像の配信基盤が遅い
 - usersテーブルに、氏名と名前（lastname, firstname）カラムがある。
   管理画面で、フルネームを表示したい。どこに書くか？
 - 税金を扱う Taxモデルがある。
