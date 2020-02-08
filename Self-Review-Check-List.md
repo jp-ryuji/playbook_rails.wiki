@@ -96,6 +96,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
 - [ ] Can only permitted users (e.g. `current_user` and/or `admin`) do CRUD operations to their possessions?
   > Say there're user A and B. A shouldn't be able to destroy B's stuff.
 - [ ] When accessing secret information, is login required and the content encrypted?
+- [ ] CSRF, XSS, etc
 
 ### Views / Helpers
 - [ ] No complex logic in views and helpers? (If there is, think of moving the code to Decorators (e.g. [draper](https://github.com/drapergem/draper)) or [View Objects](https://codeclimate.com/blog/7-ways-to-decompose-fat-activerecord-models/))
