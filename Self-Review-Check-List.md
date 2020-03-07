@@ -104,8 +104,12 @@ The goal of this is to help developers write **readable, maintainable and perfor
 ### Avoid Bad Parts
 - [ ] Avoid `accepts_nested_attributes_for`? ([see](https://github.com/rails/rails/pull/26976#discussion_r87855694))
 
-### APIs (Rest APIs)
+### APIs (REST APIs)
 - [ ] Do they have versioned namespaces, such as `v1`?
+- [ ] Does the routing follow the theory regarding CRUD, Verbs, and Actions?
+  - [English](https://guides.rubyonrails.org/routing.html#crud-verbs-and-actions)
+  - [Japanese](https://railsguides.jp/routing.html#crud%E3%80%81%E5%8B%95%E8%A9%9E%E3%80%81%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
+- [ ] Does a GET endpoint Read only? (No Side effect (CUD from CRUD) on GET)?
 - [ ] Use cache (conditional get and/or middleware such as Redis) properly?
 - [ ] Did you write documents of APIs? (You can use Swagger or something)
 
