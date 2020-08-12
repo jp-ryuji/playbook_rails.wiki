@@ -139,6 +139,8 @@ Gems that are frequently used
 * Star (to see if it's widely used/supported)
 * Latest commit (to see if it's well maintained)
 
+One example is [squeel](https://github.com/activerecord-hackery/squeel). It was widely used, but the last update is 5 Feb 2015 as of Aug 2002.
+
 ***
 
 ### [Ruby Gems and Tools for building CLI programs](https://lab.hookops.com/ruby-cli-gems.html)
