@@ -7,6 +7,9 @@ The goal of this is to help developers write **readable, maintainable and perfor
 >
 > Clean code is a reader-focused development style that produces software that's easy to write, read and maintain.
 
+### Prerequisites
+- [ ] Don't use concern.
+- [ ] Don't use helpers unless it's really needed.
 
 ### Manners
 - [ ] PR doesn't include unrelated changes? (1 PR should do 1 thing)
