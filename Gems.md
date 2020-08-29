@@ -65,8 +65,8 @@ There’re some options (gems) that are better than the default ones (But they c
 
     adapter: mysql2
     encoding: utf8mb4
-    charset: utf8mb4
-    collation: utf8mb4_general_ci
+    charset: utf8mb4 → utf8mb4_bin
+    collation: utf8mb4_general_ci → utf8mb4_bin
     ```
     ```ruby
     # schema.rb
