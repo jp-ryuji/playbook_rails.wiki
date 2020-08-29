@@ -43,10 +43,10 @@ The followings are especially important/useful.
 - [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
 - [derailed_benchmarks](https://github.com/schneems/derailed_benchmarks) Go faster, off the Rails - Benchmarks for your whole Rails app
 - [RubyCritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
+  > It wraps around three static analysis gems - Reek (ruby code smells), Flay (code duplication detection) and Flog (ABC metrics).
 - [rails_best_practices](https://github.com/flyerhzm/rails_best_practices) a code metric tool for rails projects
 - [sandi_meter](https://github.com/makaroni4/sandi_meter) Static analysis tool for checking Ruby code for Sandi Metz' rules
-- [rubycritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
-  > It wraps around three static analysis gems - Reek (ruby code smells), Flay (code duplication detection) and Flog (ABC metrics).
+- [MetricFu](https://github.com/metricfu/metric_fu)
 - [lograge](https://github.com/roidrage/lograge)
 - [rack-cors](https://github.com/cyu/rack-cors) - Rack Middleware for handling Cross-Origin Resource Sharing (CORS), which makes cross-origin AJAX possible.
 - [email_validator](https://github.com/balexand/email_validator) - An email validator for Rails.
