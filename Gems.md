@@ -41,7 +41,8 @@ The followings are especially important/useful.
 - [ridegepole](https://github.com/winebarrel/ridgepole)
   - Don't modify the existing migration files. If you want to do so, use the gem.
 - [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
-- [https://github.com/schneems/derailed_benchmarks](https://github.com/schneems/derailed_benchmarks)
+- [derailed_benchmarks](https://github.com/schneems/derailed_benchmarks) Go faster, off the Rails - Benchmarks for your whole Rails app
+- [RubyCritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
 - [rails_best_practices](https://github.com/flyerhzm/rails_best_practices) a code metric tool for rails projects
 - [sandi_meter](https://github.com/makaroni4/sandi_meter) Static analysis tool for checking Ruby code for Sandi Metz' rules
 - [rubycritic](https://github.com/whitesmith/rubycritic) A Ruby code quality reporter
