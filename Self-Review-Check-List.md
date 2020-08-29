@@ -88,6 +88,21 @@ The goal of this is to help developers write **readable, maintainable and perfor
 - [ ] No view related logic in models?
 - [ ] Use bulk insert with [activerecord-insert](https://github.com/zdennis/activerecord-import) when there're lots of insert at once? Bulk insert is built in on Rails6.
   > Because inserting a record one by one brings high load against the database.
+- [ ] Create a method chainable class method/scope? (ref: https://techracho.bpsinc.jp/hachi8833/2020_08_13/92483)
+```ruby
+    @posts =
+      Post
+        .where(params.permit(:name))
+        .by_user(params[:user_id])
+        .with_comments(params[:show_comments])
+        .with_tags(params[:tags])
+
+# class Post
+  def self.with_comments(comments)
+    return all unless comments
+    includes(:comments)
+  end
+```
 
 ### Controllers
 - [ ] Not fat controller? (No Logic in controller?)
