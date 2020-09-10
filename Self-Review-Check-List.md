@@ -97,7 +97,7 @@ The goal of this is to help developers write **readable, maintainable and perfor
         .with_comments(params[:show_comments])
         .with_tags(params[:tags])
 
-# In the class Post
+# In Post class
   def self.with_comments(comments)
     return all unless comments
     includes(:comments)
