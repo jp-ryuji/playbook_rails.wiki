@@ -38,6 +38,10 @@ https://www.tullys.co.jp/menu
 ```
 
 #### 質問（パターン１: レストラン）
+
+
+We find a certain api endpoint is slow. How would you investigate the issue and how to fix each cause. List whatever you come up.
+
 - メニューを返すAPIのエンドポイントがある。
   メニューが200件あり、メニューの画像、名前（e.g. グリーンカレー）、値段、説明を返している。
   お客さんは、一番はじめにその画面を見るので、そのエンドポイントへのアクセスが多い。
