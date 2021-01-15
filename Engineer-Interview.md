@@ -39,7 +39,7 @@ https://www.tullys.co.jp/menu
 
 #### 質問（パターン１: レストラン）
 
-We find an API endpoint is slow.
+We find an API endpoint is slow and the server load is heavy.
 It returns 200 records at once.
 Each record in the response in JSON has an image.
 List all potential causes you have come up.
