@@ -42,8 +42,8 @@ https://www.tullys.co.jp/menu
 We find an API endpoint is slow and the server load is heavy.
 It returns 200 records at once.
 Each record in the response in JSON has an image.
-List all potential causes you have come up.
-And explain how to fix each.
+List all potential causes you have come up with.
+And explain how to investigate and fix each cause.
 
 - メニューを返すAPIのエンドポイントがある。
   メニューが200件あり、メニューの画像、名前（e.g. グリーンカレー）、値段、説明を返している。
