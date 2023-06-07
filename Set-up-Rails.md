@@ -90,7 +90,7 @@
 
   $ git add .
 
-  $ git commit -m 'add default rails'
+  $ git commit -m 'add rails'
   ```
 
 ---
