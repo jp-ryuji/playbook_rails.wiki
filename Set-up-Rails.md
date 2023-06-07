@@ -91,6 +91,10 @@
   $ git add .
 
   $ git commit -m 'add rails'
+
+  $ bundle config set --local path 'vendor/bundle'
+
+  $ bundle install
   ```
 
 ---
