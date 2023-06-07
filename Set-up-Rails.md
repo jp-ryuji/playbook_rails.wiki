@@ -85,12 +85,12 @@
 
   $ git init
 
-  $ git commit --allow-empty -m "Initial commit"
+  $ git commit --allow-empty -m "initial commit"
   ## This is not mandatory.
 
   $ git add .
 
-  $ git commit -m 'Add default rails'
+  $ git commit -m 'add default rails'
   ```
 
 ---
