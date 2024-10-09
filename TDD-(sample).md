@@ -173,7 +173,7 @@ PoC では、staging と production 2つの環境を利用する。
 - Elasticsearch 等の全文検索エンジン
 - ロギング
   - TODO: PoC までは不要と思われるが、AWS の場合 CloudWatch だけではログの検索性、アラート検知に優れているとは言えないため、サードパーティのサービスの利用も考える。
-- 監視
+- モニタリング
   - TODO: PoC までは不要と思われるが、その後のフェーズで Datadog, Sentry, NewRelic などを検討する。
 - Pub/Sub（TODO: 必要性を要確認）
 
